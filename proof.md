@@ -165,4 +165,4 @@ The same condensate **fraction** theorem holds uniformly on each fixed interval 
 - Keep $m=s^3$ throughout. Cell count thresholds and constants in (7)–(8) can depend on the interval. The uniform-site score average is at most $\rho_+u\delta/2$, and the mark trace needs only insertion up to $N$. The cut and interaction estimates are unchanged.
 - In (10) use the exact $m_a=N|a|/V\asymp m$. We have $m_a m^{-2}|b|/V\le C_{\rho_+}/N$ and $m^2/(NV)\le \rho_-^{-1}M^{-2}$. The first norm in (15) uses $\langle n_b\rangle=(N/V)|b|$. These changes only alter fixed constants. At these fillings the zero-mode density equals $(N/V)q_0$.
 
-This extension supplies no uniform estimate as the filling tends to zero or infinity.
+The [separate extension to low density](dilute.md) gives a uniform result down to arbitrarily small filling with a different choice of length and temperature scales. The high-density limit remains open here.

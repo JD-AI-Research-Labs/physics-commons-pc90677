@@ -1,5 +1,6 @@
-"""Small exact checks for local.md (1) and proof.md Sections 4-6."""
+"""Finite algebra checks for the main proof and its extensions."""
 from collections import Counter
+from functools import lru_cache
 from itertools import product
 from fractions import Fraction
 
@@ -55,6 +56,45 @@ def check_creation():
     print("Creation commutator on occupation vectors:", checked)
 
 
+def check_vacant_creation():
+    # Check R4 one directed neighbor pair at a time, and the commuting
+    # interaction. Unnormalized monomials make all entries integral.
+    def project(x, r):
+        def operation(m):
+            if m[x] == r:
+                yield m, 1
+        return operation
+
+    def difference(left, right):
+        out = Counter(left)
+        out.subtract(right)
+        return {key: value for key, value in out.items() if value}
+
+    checked = 0
+    for m in product(range(6), repeat=2):
+        for x, z in ((0, 1), (1, 0)):
+            p = {m: 1}
+            cx, cz = create(x), create(z)
+            ax, az = remove(x), remove(z)
+            p0, p1 = project(x, 0), project(x, 1)
+
+            def insert(v):
+                return chain(v, cx, p0)
+
+            def hop(v):
+                # Positive hopping matrix, before the overall minus sign.
+                return Counter(chain(v, cz, ax)) + Counter(chain(v, cx, az))
+
+            assert not difference(interaction(insert(p)), insert(interaction(p)))
+            lhs = difference(hop(insert(p)), insert(hop(p)))
+            positive = Counter(chain(p, cz, p0)) + Counter(chain(p, cx, cx, p0, az))
+            assert lhs == difference(positive, chain(p, cz, p1))
+            assert chain(p, p0, ax, cx) == chain(p, p0)
+            assert chain(p, cx, p0, ax) == chain(p, p1)
+            checked += 1
+    print("Vacant-site creation and hopping commutators:", checked)
+
+
 def rotate(state, labels, step):
     result = list(state)
     for k, label in enumerate(labels):
@@ -95,8 +135,48 @@ def check_paths():
     print("Cellwise sums with fixed last label:", len(paths)**2)
 
 
+def check_deletion():
+    # A toy snapshot on a five-site ring. Site 4 lies outside the test set.
+    # The crossing boxes test a simultaneous choice across partitions.
+    boxes = [((i,), 4) for i in range(4)]
+    boxes += [((0, 1), 5), ((2, 3), 5), ((1, 2, 3), 6)]
+
+    @lru_cache(None)
+    def deleted(counts):
+        ranges = [range(n + 1) for n in counts[:4]]
+        kept = max(sum(y) for y in product(*ranges)
+                   if all(sum(y[i] for i in q) <= cap for q, cap in boxes))
+        return sum(counts[:4]) - kept
+
+    checked = 0
+    for first in product(range(10), repeat=4):
+        if sum(first) > 9:
+            continue
+        x = first + (9 - sum(first),)
+        cost = deleted(x)
+        overfull = set()
+        bound = Fraction()
+        for q, cap in boxes:
+            n = sum(x[i] for i in q)
+            if n > cap:
+                overfull.update(q)
+                bound += Fraction(2*n*(n-1), cap)
+        assert cost <= sum(x[i] for i in overfull) <= bound
+        for i, n in enumerate(x):
+            if n:
+                for step in (1, -1):
+                    y = list(x)
+                    y[i] -= 1
+                    y[(i+step) % len(y)] += 1
+                    assert abs(deleted(tuple(y)) - cost) <= 1
+                    checked += 1
+    print("Single moves for simultaneous occupancy constraints:", checked)
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Enable assertions")
     check_creation()
     check_paths()
+    check_deletion()
+    check_vacant_creation()
