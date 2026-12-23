@@ -1,0 +1,3 @@
+Creation commutator on occupation vectors: 315
+Endpoint assignments and shared-label cases: 676
+Cellwise sums with fixed last label: 25
