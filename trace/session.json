@@ -1,0 +1,1078 @@
+{
+  "problem": "PC-90677",
+  "source": "Codex session excerpts",
+  "events": [
+    {
+      "time_utc": "2026-12-23T10:32:23.083Z",
+      "speaker": "user",
+      "event": "research prompt",
+      "text": "So nun kommt ein einmaliger Sonderauftrag - mache hier weiter mit der Forschung […]"
+    },
+    {
+      "time_utc": "2026-12-23T11:35:06.509Z",
+      "speaker": "user",
+      "event": "research prompt",
+      "text": "Für den Sonderlauf jetzt gerade ein Hinweis: du darfst, wenn du denkst es ist sinnvoll und möglich auch mehr als ein Problem gleichzeitig bearbeiten"
+    },
+    {
+      "time_utc": "2026-12-23T17:32:53.677Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2286",
+      "input": "for(let n of [90681,90678,90677,90672])await eval(load('prop'))(n,'statement',2600)",
+      "returned_utc": "2026-12-23T17:32:53.991Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:34:49.244Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2298",
+      "input": "await eval(load('prop'))(90677,'best_known',3000); await eval(load('prop'))(90677,'sources',2000)",
+      "returned_utc": "2026-12-23T17:34:49.391Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:34:58.237Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2300",
+      "input": "let r=await tools.web__run({open:[{ref_id:'https://zenodo.org/records/25550277/files/bose_hubbard_condensation_v5.pdf'},{ref_id:'https://hexagonmath.org/pdf/2612.04104v1'},{ref_id:'https://github.com/OpenRSI-Foundation/physics-commons/issues/5289'}],search_query:[{q:'site:hexagonmath.org Bose Hubbard unit filling unrestricted low temperature \"condensation\" Goel 3d 2026'}],response_length:'long'});store(\"goelboson\",r);text(r.slice(0,3200));text(r.split(\"\\n\").filter(t=>t.includes('https:')&&!t.startsWith('L')).slice(-10))",
+      "returned_utc": "2026-12-23T17:35:00.345Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:35:27.670Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2306",
+      "input": "let s=await eval(load('ghtext'))('david44hello/paper_bose-hubbard-condensation','v5','README.md','bosread');text(s.slice(0,1640))\ntext(load('goelboson').split('turn894view1')[1]?.slice(0,1080));text(await tools.exec_command({cmd:`ls \"${load('spec')}\" | grep -E 'goel|bose|pdf.py'`}))",
+      "returned_utc": "2026-12-23T17:35:28.252Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:35:32.106Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2307",
+      "input": "let s=await eval(load('ghtext'))('david44hello/paper_bose-hubbard-condensation','v5','paper/bose_hubbard_condensation_v5.tex','g5')\ntext([s.length]);text(s.split('\\n').map((l,i)=>[l,i]).filter(([l])=>/^\\\\(sub)?section|^\\\\begin\\{(lemma|proposition|theorem)/.test(l)).map(([l,i])=>i+\" \"+l.slice(0,98)).join('\\n'))",
+      "returned_utc": "2026-12-23T17:35:32.920Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:35:37.427Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2308",
+      "input": "store(\"gl\",`(...pairs)=>{for(let [s,e] of pairs)text(load('g5').split('\\\\n').slice(s,e).join('\\\\n'))}`);eval(load('gl'))([171,207],[310,356],[742,770],[1361,1409])",
+      "returned_utc": "2026-12-23T17:35:37.458Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:35:42.399Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2309",
+      "input": "eval(load(\"gl\"))([1129,1165],[1173,1186],[1210,1247],[1268,1359])",
+      "returned_utc": "2026-12-23T17:35:42.424Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:35:52.014Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2310",
+      "input": "eval(load(\"gl\"))([215,237],[393,470],[493,523],[549,582],[809,833],[1021,1047])",
+      "returned_utc": "2026-12-23T17:35:52.027Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:36:07.142Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2311",
+      "input": "eval(load(\"gl\"))([248,310],[354,395],[614,713],[1104,1128])",
+      "returned_utc": "2026-12-23T17:36:07.169Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:36:17.654Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2312",
+      "input": "eval(load(\"gl\"))([713,730],[1046,1060],[1246,1267],[1173,1210])\ntext(load(\"g5\").split(\"\\n\").filter(l=>l.includes(\"OAIdu\")).slice(-4));text(await tools.clock__curr_time({}))",
+      "returned_utc": "2026-12-23T17:36:17.682Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:36:22.771Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2313",
+      "input": "text(load(\"g5\").slice(load(\"g5\").indexOf('\\\\bibitem{OAIdu}'),load(\"g5\").indexOf('\\\\bibitem{OAIdu}')+550));text(load('g5').split('\\n').filter(l=>/proposition|lemma|theorem/.test(l)&&l.includes(\"loc-second\")))\nlet r=await tools.web__run({search_query:[{q:\"OpenAI A density-uniform condensate bound for dilute Bose gases 2026 rotation skeleton open slab proof\"}],response_length:\"short\"});store('oaiuniform',r);text(r.slice(0,1250))",
+      "returned_utc": "2026-12-23T17:36:25.883Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:36:34.009Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2314",
+      "input": "let url='https://raw.githubusercontent.com/openai/math/main/preprints/A-density-uniform-condensate-bound-for-dilute-Bose-gases-September-27-2026/paper.pdf'\ntext(await tools.exec_command({cmd:`curl --fail --location --silent --show-error '${url}' --output ${load('spec')}/oai-dense.pdf`/* permission omitted *//* permission omitted */}))\nawait eval(load('s'))(`${load('np')} - <<'PY'\nimport pypdf\nfrom pathlib import Path\np=pypdf.PdfReader('oai-dense.pdf')\nPath('oai-dense.txt').write_text('\\\\n'.join(x.extract_text() for x in p.pages))\nprint(len(p.pages))\nPY\ngrep -nE 'Lemma 8|Lemma 10|Proposition 10|Theorem 1' oai-dense.txt | tail -18`)",
+      "returned_utc": "2026-12-23T17:36:38.728Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:37:11.483Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1209",
+      "input": "store(\"bhroot\",\"/work/boh90677\");let a=await tools.mcp__codex_apps__github_fetch_file({repository_full_name:\"david44hello/paper_bose-hubbard-condensation\",ref:\"v5\",path:\"paper/bose_hubbard_condensation_v5.tex\"});let s=a.structuredContent?.content;if(!s){text(a.content?.[0]?.text.slice(0,2000));exit()}store(\"boh\",s);text([a.structuredContent.sha,s.length,s.split(\"\\n\").length]);text(s.split(\"\\n\").map((l,i)=>[l,i]).filter(([l,i])=>l.startsWith('\\\\section')||l.startsWith('\\\\subsection')).map(([l,i])=>`${i+1}: ${l}`).join('\\n'))",
+      "returned_utc": "2026-12-23T17:37:11.951Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:37:14.737Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1210",
+      "input": "store(\"bhsec\",\"(i,j)=>text(load('boh').split('\\\\n').slice(i-1,j).join('\\\\n'))\");eval(load('bhsec'))(1061,1355)",
+      "returned_utc": "2026-12-23T17:37:14.782Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:37:24.058Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2321",
+      "input": "await eval(load('s'))(\"sed -n '1126,1147p;1216,1236p;1644,1698p;1753,1789p' oai-dense.txt\",2400)",
+      "returned_utc": "2026-12-23T17:37:24.091Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:37:36.625Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1212",
+      "input": "eval(load(\"bhsec\"))(1014,1060);eval(load(\"bhsec\"))(311,460)",
+      "returned_utc": "2026-12-23T17:37:36.648Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:37:41.625Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1213",
+      "input": "eval(load(\"bhsec\"))(208,311);eval(load(\"bhsec\"))(487,665)",
+      "returned_utc": "2026-12-23T17:37:41.804Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:37:55.830Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1214",
+      "input": "store(\"bhcmd\",\"async (cmd,args={})=>{let a=await tools.exec_command({cmd,...args});text(a.output)}\");await eval(load(\"bhcmd\"))(\"rg -n 'Lemma 10|comparison|witness|selected|reverse state|components|list of|listing' /work/physics-special/oai-dense.txt | tail -75; ls problems/PC-90677\")",
+      "returned_utc": "2026-12-23T17:37:55.877Z",
+      "output": "[long or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:37:58.913Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1215",
+      "input": "await eval(load(\"bhcmd\"))(\"sed -n '1398,1510p;1561,1845p' /work/physics-special/oai-dense.txt\",{max_output_tokens:6600})",
+      "returned_utc": "2026-12-23T17:37:58.957Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:38:03.878Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1216",
+      "input": "await eval(load(\"bhcmd\"))(\"ls -la problems/PC-90677; sed -n '1199,1292p' /work/physics-special/oai-dense.txt; python3 - <<'PY'\\nimport json\\na=json.load(open('/work/physics-special/contributions-1744.json'))['problems']['5289'];print(a['statement'])\\nPY\")",
+      "returned_utc": "2026-12-23T17:38:03.986Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:38:08.322Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1217",
+      "input": "eval(load(\"bhsec\"))(665,745);await eval(load(\"bhcmd\"))(\"sed -n '1050,1203p' /work/physics-special/oai-dense.txt\")",
+      "returned_utc": "2026-12-23T17:38:08.364Z",
+      "output": "[long or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:38:30.199Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1219",
+      "input": "await eval(load(\"bhcmd\"))(\"ls -la problems/PC-90677; find /work/physics-special -name '*90677*' -o -name '*bose*' | head -40; sed -n '850,925p' /work/physics-special/oai-dense.txt\")",
+      "returned_utc": "2026-12-23T17:38:30.447Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:38:49.416Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2328",
+      "input": "await eval(load(\"put\"))(\"problems/PC-90677/local.md\",String.raw`# Local control at unit filling\n\nThroughout we use the normalization and cell grid of the [proof](proof.md). The one-particle Laplacian has off-diagonal entries $-1$ on nearest-neighbor bonds and diagonal 6. The interaction on a configuration is $u\\sum_x n_x(n_x-1)/2$. The temperature $\\tau$ satisfies $0<\\tau\\le u/\\log(1/u)$, the particle number is $N=V=L^3$, and $u$ is small. For fixed large $K$, let $n=\\lfloor L\\sqrt u/K\\rfloor$, $s=L/n$, $m=s^3$ and $\\delta=s^2$. We use sufficiently large $L$ after fixing $u$, so $K\\le s\\sqrt u\\le2K$.\n\nWe follow the localization and Gibbs tilt arguments of [Goel v5, §4](https://github.com/david44hello/paper_bose-hubbard-condensation/blob/v5/paper/bose_hubbard_condensation_v5.tex). Their dilute hypotheses are replaced throughout. Here $u$ controls the interaction, the cost of adding a particle and the scale of a density fluctuation. Cell populations are of order $u^{-3/2}$. High site multiplicity replaces proximity to another particle as the obstruction at a bridge endpoint.\n\n## 1. Canonical energy estimates\n\nWrite $F_j^W$ for the canonical free energy at particle number $j$ with extra potential $-\\sum_x W(x)n_x$, $F_j=F_j^0$. With constants independent of $u,V,\\tau$,\n$$\n F_N\\ge c u N,\\qquad F_{N+k}\\ge F_N+c u k\\quad(k\\ge0),\\qquad\n F_j^W-F_{j-1}^W\\le C_F u\\quad(1\\le j\\le 2V,\\ W\\ge0).             \\tag{1}\n$$\n\nTo see the first assertion, partition the torus into boxes of side lengths two or three. On two distinguished particles in one box the sum of their Neumann kinetic energies plus the coincidence indicator has a strictly positive bottom. Its kernel would require a constant vanishing on the diagonal, and there are only finitely many box shapes. Pair off labels in each occupied box in the sectors specified by which box contains each label, dropping interbox kinetic edges and all unused interactions. This gives a lower bound $cuN$, even with half the kinetic energy reserved, since there are at most $V/8$ boxes and $u\\le1$. For entropy we use the elementary dimension estimate on $i$ symmetric particles supported on $d$ sites,\n$$\n S\\le\\log\\binom{d+i-1}{i}\\le (i+d)\\log 2 .\n$$\nThus the entropy cost for $N$ is $o(uN)$. The free energy per particle is nondecreasing. In a symmetric state strong subadditivity on overlapping label sets makes the marginal entropies concave in the number of labels, starting at zero. Deleting a label keeps kinetic energy per particle, reduces interaction per particle and cannot reduce entropy per particle. Apply the variational principle to the resulting marginal. This proves the second assertion.\n\nFor the third, distinguish one added label and give it the uniform mixture of the $H$ plane waves of kinetic energy at most $u$, with $H\\ge cVu^{3/2}$ by the frequency grid for sufficiently large $L$. In product with the old Gibbs state its added free energy is at most $u+u(j-1)/V-\\tau\\log H$, by the uniform diagonal. The partition function symmetric only on the old labels is at most $j$ times the fully symmetric partition function. Indeed the full permutation average of the nonnegative heat kernel includes those permutations fixing the distinguished label with relative weight $1/j$. Hence the remaining cost is at most $\\tau\\log(j/H)\\le Cu$. No exclusion or cutoff on the occupation is used.\n\n## 2. A local bound with a quadratic term\n\nFor a union $B$ of $b\\ge1$ grid cells put $\\varphi(x)=\\exp(-d_\\infty(x,B)/s)$, using periodic distance. For a state $\\sigma$ of $j\\le N$ particles write $\\mathcal F^W(\\sigma)$ for the free energy functional and $n_p=\\sum p(x)n_x$. For $0\\le W\\le u$, any fixed $A>0$ and small $u$ we have\n$$\n \\mathcal F^W(\\sigma)-F_j^W\\ \\ge\\\n Au\\langle n_\\varphi\\rangle_\\sigma+\n c u\\Big\\langle\\sum_{x\\in B}n_x^2\\Big\\rangle_\\sigma-C_A u |B| .   \\tag{2}\n$$\n\nUse a one-particle isometry $f\\mapsto(pf,qf)$ with $p^2+q^2=1$. Apply its tensor power, dephase by the number $i$ of labels in the first color and take the two conditional marginals. With weights $w_i$ of the sectors, the original functional dominates the average of the two marginal functionals minus $\\tau H(w)$ and the localization cost\n$$\n \\langle n_E\\rangle_\\sigma,\\qquad\n E(x)=\\tfrac12\\sum_{y\\sim x}\\big((p(x)-p(y))^2+(q(x)-q(y))^2\\big).\n$$\nIndeed dephasing increases entropy, subadditivity bounds each sector entropy, cross interactions are nonnegative and expansion of the edge forms gives the cost. Also $H(w)\\le C(1+\\sum i w_i)$ by comparison with geometric weights, and $\\sum i w_i=\\langle n_{p^2}\\rangle$.\n\nTake $p=1$ up to distance $hs$ from $B$, cosine taper to zero over the next $s$ and use the complementary sine for $q$. Its first support has size at most $C(h+4)^3|B|$. In the first color retain $u\\sum n_x^2/4$ and use the remaining quadratic term to bound the energy below by any fixed multiple of $ui$ minus a corresponding constant times $u$ times the support size. This absorbs $W$, entropy by the dimension estimate, sector entropy in the average and the loss $C_F ui$ from (1) on the other color. On $B$ the first color has exactly the original occupations in distribution after averaging. Integrate in $h\\ge0$ against $e^{-h}dh$. The averaged $p^2$ dominates $\\varphi$, while the averaged $E$ is at most $Cs^{-2}\\varphi$ by the taper and unit edge length. Since $s^{-2}\\le u$, this proves (2). In particular the Gibbs mean of $n_B$ at any such $j,W$ is at most $C |B|$.\n\n## 3. Tilt and upper tails\n\nWrite $\\Gamma$ for the $N$-particle Gibbs state at $W=0$. For a symmetric real position function $G$ of bounded increments under one jump, set $g=e^G$, $M=\\operatorname{Tr}\\Gamma g^2$, $\\sigma_g=g\\Gamma g/M$ and let $\\mathbb E_g$ denote its position average. Then\n$$\n \\mathcal F^0(\\sigma_g)-F_N\n \\le C\\mathbb E_g\\sum_{X'\\sim X}(G(X')-G(X))^2\n       +\\tau(2\\mathbb E_g G-\\ln M).                              \\tag{3}\n$$\nThe sum moves one label by one step. To check this, $\\omega=\\Gamma^{1/2}g^2\\Gamma^{1/2}/M$ has the same spectrum as $\\sigma_g$. The energy difference times $M$ equals the sum over unordered configuration edges of $\\operatorname{Re}\\Gamma(X,X')(g(X)-g(X'))^2$, by commuting the Hamiltonian with $\\Gamma$ on the labeled space with the symmetric projector included. Bound the matrix element by the geometric mean of the two diagonals, and the squared difference by $C g(X)g(X')(G(X)-G(X'))^2$. The arithmetic mean then gives the first term. The relative entropy of $\\omega$ to $\\Gamma$ is bounded by the relative entropy of the two position laws by preparing the same normalized vectors $\\Gamma^{1/2}|X\\rangle/\\sqrt{\\Gamma(X,X)}$ from those laws. This gives the second term.\n\nWrite $\\mathbb P$ for the original position law. The following consequences hold for arbitrary specified unions $B$:\n$$\n \\log\\mathbb E e^{2\\lambda n_\\varphi}\\le C\\lambda |B|\n                     \\quad(0\\le\\lambda\\le1),                    \\tag{4}\n$$\n$$\n \\mathbb P\\Big(\\sum_{x\\in B} n_x\\mathbf1_{\\{n_x>2J_0\\}}>\\eta |B|\\Big)\n    \\le e^{-c_\\eta\\sqrt u |B|}                                  \\tag{5}\n$$\nfor any fixed $\\eta>0$ and sufficiently large fixed integer $J_0=J_0(\\eta)$. For (4) put $G=\\lambda n_\\varphi$. The edge cost is at most $Cs^{-2}\\mathbb E_g n_\\varphi$, and $\\ln M\\ge0$. Use (2) with large $A$ and integrate $\\partial_\\lambda\\ln M=2\\mathbb E_g n_\\varphi$. In particular $\\mathbb E n_Q^2\\le C m^2$ for a cell $Q$ by tail integration.\n\nFor (5) let $G=\\lambda\\sum_{x\\in B}(n_x-J_0)_+$, $0\\le\\lambda\\le\\sqrt u$. The edge cost is bounded by $Cu\\mathbb E_g n_\\varphi$ since only jumps meeting $B$ matter. Using (2) and (3) gives $\\mathbb E_g\\sum_{x\\in B} n_x^2\\le C|B|$ uniformly in $J_0$. Thus $\\ln M\\le 2C\\lambda |B|/J_0$ by integration. A site with $n_x>2J_0$ contributes at least $n_x/2$ to the sum of positive parts. Exponential Markov at $\\lambda=\\sqrt u$ proves (5).\n\n## 4. Lower tail\n\nThere are constants $b_->0$ small and $b_+$ large, for $K$ sufficiently large and fixed, such that\n$$\n \\mathbb P(n_Q<2b_-m\\ \\text{for all }Q\\subset B)\n +\\mathbb P(n_Q>b_+m/2\\ \\text{for all }Q\\subset B)\n \\le C e^{-c m b}.                                             \\tag{6}\n$$\nThe upper tail follows from (4). For the lower tail take disjoint cosine masks $p$ on the test cells equal to one within $s/4$ of their centers and zero beyond $s/3$, using a sine complement. Let $0\\le\\psi\\le1$ equal one on these supports and their nearest neighbors, vanishing outside the concentric cubes of radius $5s/12$. Use the square of a $C/s$-Lipschitz cutoff. Then $E\\le Cs^{-2}\\psi$ and\n$\\sum_{y\\sim x}|\\psi(x)-\\psi(y)|^2\\le Cs^{-2}(\\psi(x)+s^{-2}\\mathbf1_B(x))$.\n\nIn the second color insert $k=\\lfloor\\eta |B|\\rfloor$ particles in the normalized equal superposition of disjoint smooth lattice bumps of radius $s/8$ in the cells, each individually normalized. Its sup norm squared is at most $C/|B|$ and its kinetic energy at most $C/s^2$ by scaling a fixed smooth bump. Use the pure symmetric product. The second color vanishes there, so insertion preserves entropy under the Fock tensor decomposition on disjoint supports. The cost is at most $C k/s^2+Cu k^2/|B|$, including all on-site pairs. Thus the original second-color functional in sector $i$ is at least\n$$\n F_{N-i+k}-Ck/s^2-Cu k^2/|B|\\ge\n F_N+cuk-C_Fui-Ck/s^2-Cu k^2/|B|\n$$\nby (1). Choose $\\eta$ small and then $K$ large. Applying the dimension bound in the first color and the sector entropy bound gives\n$$\n \\mathcal F^0(\\sigma)-F_N\\ge c'u |B|-C u\\langle n_\\psi\\rangle_\\sigma .\n$$\nUse a sufficiently small fixed proportion of (2) in this inequality to retain half the positive constant and gain a positive multiple of $u\\langle n_B\\rangle$. Now use (3) with $G=-\\lambda n_\\psi$, $0\\le\\lambda\\le1$. The extra positive term absorbs $Cs^{-4}\\mathbb E_g n_B$. For $f(\\lambda)=-\\ln M$ this gives\n$Cu f'(\\lambda)+\\tau f(\\lambda)\\ge c'' u |B|$, since $f'=2\\mathbb E_g n_\\psi$. Thus $f(1)\\ge c'''|B|$ by integration, using $\\tau/u\\le1$. On the shortage event $n_\\psi\\le2b_- m b$, proving (6) by choosing $b_-$ small. All statements apply uniformly for sufficiently large $L$ and arbitrarily small positive temperature in the indicated range.`)\ntext(new Date())",
+      "returned_utc": "2026-12-23T17:38:49.464Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:38:59.750Z",
+      "speaker": "main",
+      "event": "commentary",
+      "ref": "main.2330",
+      "text": "Ich arbeite jetzt an der Bose-Einstein-Kondensation bei einem Teilchen pro Gitterplatz. Der bisherige Beweis für dünn besetzte Gitter setzt voraus, dass viele Teilchen voneinander isoliert sind. Für die dichtere Besetzung habe ich eine Abschätzung entwickelt, die stattdessen stark überfüllte Gitterplätze kontrolliert. Ich prüfe, ob sie für den gesamten Beweis ausreicht."
+    },
+    {
+      "time_utc": "2026-12-23T17:39:25.759Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1221",
+      "input": "await eval(load(\"bhcmd\"))(\"cat problems/PC-90677/local.md\")",
+      "returned_utc": "2026-12-23T17:39:25.798Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:39:55.446Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1223",
+      "input": "await eval(load(\"bhcmd\"))(\"ls -l problems/PC-90677; find /work/physics-special -name '*90677*' -o -name '*bose*' | head -40; sed -n '680,730p' /work/physics-special/oai-dense.txt\")",
+      "returned_utc": "2026-12-23T17:39:55.701Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:40:05.494Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1225",
+      "input": "text(await tools.exec_command({cmd:\"ls -l problems/PC-90677; find /work/physics-special -name '*90677*' -o -name '*bose*' | head -40; date -u\"}))",
+      "returned_utc": "2026-12-23T17:40:05.721Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:40:08.772Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2331",
+      "input": "await eval(load(\"put\"))(\"problems/PC-90677/paths.md\",String.raw`# Slab controls with multiple occupancy\n\nUse the [local bounds](local.md) and their notation. In particular $m=s^3$ and $u\\delta$ is between $K^2$ and $4K^2$. The full inverse temperature is $\\beta=1/\\tau>2\\delta$. We work on the periodic cubic lattice, in sup distances. This file supplies the path inputs for the [opening proof](proof.md). The marked-color method is adapted from [Goel v5, §4](https://github.com/david44hello/paper_bose-hubbard-condensation/blob/v5/paper/bose_hubbard_condensation_v5.tex). Only one kind of mark is needed here.\n\n## 1. Closed paths and excursions\n\nTake a labeled slab of duration $\\delta$ with independent continuous-time walks of rate one to each neighbor and weight\n$$\n \\prod_{i<j}\\exp\\left(-u\\int_0^\\delta\\mathbf1_{\\{\\omega_i(t)=\\omega_j(t)\\}}dt\\right).\n$$\nSum over starts and ends, close by the kernel for the remaining time with the bosonic projection and divide by $Z_N$. This is a probability law by the finite-matrix product formula and trace composition. Symmetric positions at each time have the Gibbs law. A path is long if its lift has sup diameter greater than $Ds$, with $D$ a large fixed integer. For $b$ specified cells let $J$ count such paths ending there. We claim\n$$\n                  \\log\\mathbb E_{\\rm cl}e^J\\le C e^{-cD^2}mb.       \\tag{7}\n$$\nHere $c,C$ are independent of large $D$, with $u$ sufficiently small depending on $D$.\n\nWrite $k_t$ for the free heat kernel. It is at most $C(1+t)^{-3/2}$ up to time $\\delta$ by the Fourier sum for $L\\gg s$. On the infinite lattice the same bound follows by integration, and $k_\\delta(x)\\ge c_D s^{-3}$ for $|x|\\le(D+10)s$ by the local central limit theorem. The latter follows by scaling frequencies by $1/s$ in Fourier inversion, with Gaussian domination from the lattice dispersion and uniform absolute error in the rescaled position. A walk up to time $\\delta$ travels more than $hs/4$ from its start with probability at most $Ce^{-c h\\min(h,s)}$ by the coordinate exponential martingales, using parameters of order $\\min(1,h/s)$ with a small factor. Hence the free kernel for paths with diameter in $(hs,2hs]$, $h=2^jD$, is at most $Cs^{-3}e^{-c B_h}$, $B_h=h\\min(h,s)$. Split at half time. One half has large excursion relative to its outer endpoint, and the other gives the heat bound, using reversibility.\n\nFor a marked path with end cell $Q$ and bin $h$ both endpoints are within $2hs$ of $Q$. On the neighborhood $\\Omega_{Qh}$ of radius $(2h+3)s$ choose a multiplier $p_{Qh}$ equal to one up to $2hs$, tapering to zero over the next $s$ with Lipschitz bound $C/s$. Let $\\Pi_{Qh}$ project on constants there. Use\n$$\n g_h=\\kappa B_h/\\delta,\\qquad \\eta_h=e^{-\\kappa B_h},\\qquad\n H_{Qh}=(1-\\Pi_{Qh})/\\delta+g_h .\n$$\nFor small fixed $\\kappa$ and large $D$ the free bin kernel times $e-1$ with end in $Q$ is dominated entrywise by $\\eta_h p_{Qh}\\exp(-\\delta H_{Qh})p_{Qh}$. Indeed the uniform refresh part has entries $(1-e^{-1})e^{-\\kappa B_h}/|\\Omega_{Qh}|$ and $|\\Omega_{Qh}|\\le C(h+3)^3m$. This comparison includes all lifts, even for wrapping boxes.\n\n## 2. Paying for the marks\n\nHere are details to ensure uniformity in $u$ and at very low temperature. First restrict to finitely many bins. Add a one-particle color for each $(Q,h)$ above. Keep the original Hamiltonian on the original particles and give the other colors only their respective one-body Hamiltonians $H_{Qh}$. Write $\\mathcal H$ for this Hamiltonian on the enlarged symmetric $N$-particle space and\n$$\n v f=(f,(\\sqrt{\\eta_h}p_{Qh}f)_{Q,h}),\\quad\n \\mathcal V=v^{\\otimes N},\\quad\n a(x)=\\tfrac12\\ln(1+\\sum_{Q,h}\\eta_h p_{Qh}(x)^2),\\quad A=n_a .\n$$\nUse $a$ on all colors. Expanding the marked exponential as a product of one plus the mark and dropping interactions incident to marked labels gives entrywise domination of the tested slab by $\\mathcal V^*e^{-\\delta\\mathcal H}\\mathcal V$ on symmetric configurations. This follows first on labeled paths, then by permutation averaging. The map $e^{-A}\\mathcal V$ is an isometry since multiplication intertwines and $\\mathcal V^*\\mathcal V=e^{2A}$ on the original space. Compose with the nonnegative outer kernel. Schatten Hölder with exponents $\\beta/(\\beta-\\delta)$ and $p=\\beta/\\delta$ and compression by this isometry give\n$$\n \\mathbb E_{\\rm cl} e^J\n \\le\\left(\\frac{\\operatorname{Tr}(e^A e^{-\\delta\\mathcal H} e^A)^p}{Z_N}\\right)^{1/p}\n$$\nwith $J$ temporarily counting the included bins.\n\nSet $\\Sigma=\\sum_h(h+3)^3\\eta_h\\le C e^{-c'D^2}$ for $s\\ge D$, by splitting at $s$. In the numerator one can use $\\operatorname{Tr}\\exp(-\\beta\\mathcal H')$ as an upper bound, where $\\mathcal H'$ subtracts\n$$\n W(x)=C\\delta^{-1}\\sum_{Q,h}\\eta_h\\mathbf1_{\\Omega_{Qh}}(x)\n \\quad\\text{on original particles},\\qquad\n w=C\\Sigma/\\delta\\quad\\text{on marked particles}.\n$$\nIndeed, for $Y_t=e^{(2t/\\delta-1)A}e^{-t\\mathcal H}e^A$ one has\n$\\tfrac12\\partial_t\\|Y_t f\\|^2\\le-\\langle Y_t f,\\mathcal H'Y_t f\\rangle$. In the real part of the conjugated kinetic form the loss per edge of rate $q$ is bounded by $q(\\cosh(a(x)-a(y))-1)$ times the sum of endpoint squares. Original edge increments are at most $Cs^{-1}\\sum\\eta_h\\mathbf1_{\\Omega_{Qh}}(x)$ by padding. This sum without $Cs^{-1}$ is $O(\\Sigma)$ by counting possible centers. Marked total jump rates are at most $1/\\delta$ and $\\|a\\|_\\infty\\le C\\Sigma$. These estimates and the differentiated multiplier $2a/\\delta$ give the claimed losses, additive in the particle labels. Apply the same norm inequality on each exterior power of the many-body space with the sum of copies of $\\mathcal H'$. Since $Y_0=1$, the top $k$ log eigenvalues of the positive $Y_\\delta$ have sum bounded by $-\\delta$ times the sum of the $k$ lowest energies of $\\mathcal H'$. Subtract $kz$, maximize over $k$ including zero, and integrate against $p^2e^{pz}dz$ to get the trace bound.\n\nChoose $D$ large so $\\|W\\|_\\infty\\le u$, $g_h/2\\ge w+C_Fu$ for every bin. By integrating the Gibbs mean of $W$ and using (1)–(2) of [the local estimates](local.md) on cell covers,\n$$\n \\log(Z_j^W/Z_N)\\le C_F\\beta u(N-j)+C\\beta mb\\Sigma/\\delta\n                  \\qquad(0\\le j\\le N).\n$$\nIn the symmetric direct sum each occupation vector occurs once. The $N-j$ marked particles pay the first cost and their $w$ from half their gaps. Removing their total-number constraint costs at most $2\\sum_{Q,h}|\\Omega_{Qh}|e^{-\\beta g_h/2}$ in the logarithm by geometric summation over modes. This is $O(mb\\Sigma)$ since $\\beta\\ge2\\delta$. After the power $1/p$ this proves (7) by monotone convergence in the bins.\n\n## 3. Scores and selection\n\nTake $R=D+30$, $R_*=1000R$, and a small $\\varepsilon$ as in the [opening proof](proof.md), of order $(1+R_*)^{-2}$. For a family of paths $\\mathcal F$ define the start score at a site $a$ by\n$$\n A^-(a;\\mathcal F)=u\\int_0^{\\delta/2}\\sum_{\\omega\\in\\mathcal F}\n k_t(\\omega(t)-a)\\mathbf1_{\\{d(\\omega(t),a)\\le 3Rs\\}}\\,dt .\n$$\nThe end score $A^+$ uses the reversed family. Each individual trajectory contributes at most $Cu$ by the three-dimensional heat bound, regardless of occupancy, jumps or coincident endpoints.\n\nUse all paths in scores, including the path being tested. A label with end in $Q$ is eligible if\n\n- its lift has diameter at most $Ds$,\n- the multiplicity at its start among all starts and at its end among all ends is at most $2J_0$,\n- both respective scores are at most $H$.\n\nCall a cell usable if its end count lies in $[b_-m,b_+m]$ and at least a $1-\\varepsilon$ fraction is eligible. The stricter test uses the same counts, fraction $1-\\varepsilon/2$ and scores at most $H/2$. For the symmetric **defect** test on actual paths, call a cell defective if its count is outside $[2b_-m,b_+m/2]$ or more than an $\\varepsilon/4$ fraction fail eligibility with scores at threshold $H/2$. We choose $b_-$ small and $b_+$ large as in (6).\n\nFor every set of $b$ specified cells,\n$$\n \\mathbb P_{\\rm cl}(\\text{all defective})\\le q_{\\rm cl}^b,\\qquad\n                 q_{\\rm cl}\\longrightarrow0\\quad(u\\downarrow0).   \\tag{8}\n$$\nHere is the choice of constants and proof. After (6), take $D$ large. The chance each specified cell has at least $\\eta_0 m$ long labels is exponentially small in $mb$ by (7), with $\\eta_0=\\varepsilon b_-/20$, since exponential decay in $D^2$ beats the inverse polynomial. For short labels the starts lie in a fixed enlargement of the cells by $(D+2)s$. For either multiplicity failure, use (5) at the corresponding time on a union of grid cells covering this enlargement, of volume at most $C_D mb$ and at least $c mb$. Choose $J_0$ large with $\\eta$ there smaller than $\\eta_0/C_D$. The probability of at least $\\eta_0 m$ such failures in every specified cell is at most $\\exp(-c_D\\sqrt u mb)$.\n\nFor the remaining labels with low multiplicities sum the start scores over all such labels in the specified cells. The sum is bounded by\n$$\n                   2J_0 u\\int_0^{\\delta/2} n_{B'}(t)\\,dt\n$$\nby summing the heat kernel over distinct anchor sites. Here $B'$ is a union of cells covering a $(D+3R+3)s$ enlargement, of volume $\\le C_D mb$. The reversed bound holds for end scores. The time average on a half slab has the exponential moment bound (4) with $B'$ in place of $B$ by Jensen and stationarity of symmetric positions. Since $u\\delta\\le4K^2$, choosing $H$ sufficiently large makes the probability of at least $\\eta_0 m$ failures per specified cell at most $\\exp(-c mb)$ for either score. Combine with (6). In a defective cell with ordinary count at least one of the five failure categories reaches $\\eta_0 m$. Assign categories including high and low counts to the cells and take the largest subcollection, losing at most a factor seven in the exponent and $7^b$ in the prefactor. This proves (8) since $\\sqrt u m\\to\\infty$.\n\nFor a uniform dummy site independent of the closed configuration, the average end score is at most $u\\delta/2$ by summing the heat kernel and $N/V=1$. By increasing $H$ the rejection probability at threshold $H$ for two dummy sites is arbitrarily small. There is no dummy multiplicity condition.\n\n## 4. Restoration of bridges\n\nUse the cut that the path stays within $Rs$ of its lifted end. For displacement $\\le(D+10)s$ and large $L$ this selects at most the nearest endpoint lift, since $L/s$ tends to infinity. The free bridge on this lift has cut probability at least $p_D>0$ uniformly for large $s$. For example, on the infinite lattice its rescaling by $s$ converges along any converging sequence of rescaled endpoints to the corresponding Brownian bridge of coordinate diffusivity 2. Finite-dimensional convergence follows by the local limit estimate, and tightness on each half by bounded density relative to the free walk there (use time reversal on the second half) and the walk invariance principle. The open tube of radius 5 around the straight segment has strictly positive limiting probability and is contained in the cut. Compactness of endpoint displacements gives the assertion.\n\nConditioned on this cut the bridge's first half law is dominated by $C_D$ times the free walk law, by the heat bounds and $p_D$. The second half has the same property from the end. On the first half the distance from the start is at most $(R+D+10)s<3Rs$. Thus if the two endpoint scores against a fixed background are at most $H$, the mean interaction action against that background under the cut bridge is at most $2C_D H$. Against **any one** further fixed path it is at most $C_D u$ by the same heat integral. Only $O_R(1)$ further selected paths can interact in the application, since each grid cell carries a bounded number of selected ends and the cuts localize them.\n\nBy Jensen, with respect to the free probability bridge before the cut, the integral of the cut and interaction weights for an added row is at least $p_D e^{-C_D(1+H)}$. The same lower bound holds with any subset of these additional interactions. Consequently the normalized single-row law under those existing interactions and the cut is dominated by a fixed constant times the cut bridge law. Inserting a missing pair between such an integrated row and a frozen path thus costs a factor at least $1-Cu$ by $e^{-x}\\ge1-x$. Conditioning on all other rows proves the same comparison inside a multirow integral. These insertions are applied to unconstrained cut integrals, with no conditioning on selection. A bounded cost for a whole row and a vanishing cost for a pair are essential distinct estimates.`)\ntext(new Date())",
+      "returned_utc": "2026-12-23T17:40:08.816Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:40:31.161Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1226",
+      "input": "store(\"bhwrite\", \"async(name,body)=>{await eval(load('bhcmd'))('cat >'+load('bhroot')+'/'+name+\\\" <<'__BHS__'\\\\n\\\"+body.trim()+\\\"\\\\n__BHS__\\\\n\\\")}\")\nawait eval(load('bhwrite'))(\"insertion.md\",String.raw`\n## A heat-kernel average of creation operators\n\nFor $1\\le j\\le 2V$, $0\\le W\\le u$, $0<\\tau\\le u$ we have\n$$\n                         F_j^W-F_{j-1}^W\\le C_F u .\n$$\nHere no logarithmic reduction of $\\tau$ is needed. Write $h$ for the one-particle Laplacian with diagonal 6 and $\\mathcal H$ for the full number-preserving Hamiltonian with external term $-n_W$. Set\n$Q=e^{-h/u}$, $H=\\operatorname{Tr}Q\\ge1$. The entries of $Q$ are nonnegative and its rows and columns each sum to one. In addition $\\operatorname{Tr}e^{-h/(2u)}\\le C H$ uniformly in $L$, by the Fourier eigenvalues comparable to $|k|^2/L^2$ for the centered integer frequencies. Both traces are comparable to $1+Vu^{3/2}$ by elementary Gaussian summation.\n\nUse the Gibbs expectation $\\langle\\cdot\\rangle$ in sector $j-1$. Then\n$$\n \\langle d\\Gamma(h)\\rangle+u\\left\\langle\\sum_x n_x^2\\right\\rangle\n                       \\le C u(j+H).\n$$\nIndeed the constant-orbital product trial gives $F_{j-1}^W\\le u(j-1)(j-2)/(2V)$. Half the kinetic energy minus $\\tau$ times entropy is at least $-\\tau(j-1)-C\\tau H$ by comparison to the ideal grand partition function with one-body energy $h/2$ and fugacity $e^{-1}$. Its logarithm is $\\sum_{l\\ge1}e^{-l}\\operatorname{Tr}e^{-lh/(2\\tau)}/l\\le C H$. This proves the estimate after absorbing the external potential and the linear interaction term.\n\nIn an orthonormal eigenbasis $\\phi_k$ of $h$, let $h\\phi_k=\\lambda_k\\phi_k$, $q_k=e^{-\\lambda_k/u}$, $a_k=a(\\phi_k)$ and set\n$$\n D=\\sum_k q_k\\langle a_k a_k^\\dagger\\rangle=H+\\langle d\\Gamma(Q)\\rangle,\\qquad\n A=\\sum_k q_k\\langle a_k[\\mathcal H,a_k^\\dagger]\\rangle.\n$$\nWe have $D\\ge c(H+j)$. This is immediate if $j-1\\le H$. Otherwise apply Jensen to $e^{-x/u}$ in the normalized mode occupation measure of mass one, whose mean kinetic energy is at most $C u$ by the preceding estimate.\n\nNext $A\\le C u(H+j)$. The kinetic contribution satisfies this by\n$\\lambda e^{-\\lambda/u}\\le Cu e^{-\\lambda/(2u)}$. The potential contribution has magnitude at most $u(H+j)$ by $\\|W\\|_\\infty\\le u$, since it consists of $-\\operatorname{Tr}(WQ)-\\langle d\\Gamma(WQ)\\rangle$. For the interaction write $c_x=a(\\delta_x)$ and $b_x=a(Q\\delta_x)$. Its contribution divided by $u$ is\n$$\n \\sum_x\\langle c_x^\\dagger n_x b_x+2Q_{xx}n_x\\rangle .\n$$\nThe first sum is bounded by Cauchy–Schwarz applied to $c_x^2$ and $c_x b_x$, since\n$$\n \\sum_x\\langle b_x^\\dagger n_x b_x\\rangle\n \\le\\sum_{x,y}Q_{xy}\\langle n_x n_y\\rangle\n \\le\\sum_x\\langle n_x^2\\rangle .\n$$\nThe first inequality uses the convexity of squared norm and $c_x^\\dagger c_x=n_x$, with $n_x(n_x-1)\\le n_x^2$ at coincident sites. The second uses stochasticity.\n\nFinally average over eigenvectors $i,l$ of $\\mathcal H$ in sectors $j-1,j$ with energies $E_i,E_l$, and modes $k$, using weights\n$$\n q_k|\\langle l|a_k^\\dagger|i\\rangle|^2 e^{-E_i/\\tau}/Z_{j-1}^W .\n$$\nTheir sum is $D$ and their first energy-difference moment, with $E_l-E_i$, is $A$. Multiplying by $e^{-(E_l-E_i)/\\tau}$ and summing gives $Z_j^W/Z_{j-1}^W$ times the sector-$j$ Gibbs expectation of $d\\Gamma(Q)$, at most $j Z_j^W/Z_{j-1}^W$. Jensen thus gives\n$ j Z_j^W/Z_{j-1}^W\\ge D e^{-A/(\\tau D)}$.\nThe bounds on $D,A$ imply the claim.\n`)",
+      "returned_utc": "2026-12-23T17:40:31.194Z",
+      "output": "[no text returned]"
+    },
+    {
+      "time_utc": "2026-12-23T17:40:37.112Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1228",
+      "input": "await eval(load(\"bhcmd\"))(\"cat problems/PC-90677/paths.md\")",
+      "returned_utc": "2026-12-23T17:40:37.146Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:40:51.880Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2333",
+      "input": "text(await tools.apply_patch(String.raw`*** Begin Patch\n*** Update File: problems/PC-90677/local.md\n@@\n-Throughout we use the normalization and cell grid of the [proof](proof.md). The one-particle Laplacian has off-diagonal entries $-1$ on nearest-neighbor bonds and diagonal 6. The interaction on a configuration is $u\\sum_x n_x(n_x-1)/2$. The temperature $\\tau$ satisfies $0<\\tau\\le u/\\log(1/u)$, the particle number is $N=V=L^3$, and $u$ is small. For fixed large $K$, let $n=\\lfloor L\\sqrt u/K\\rfloor$, $s=L/n$, $m=s^3$ and $\\delta=s^2$. We use sufficiently large $L$ after fixing $u$, so $K\\le s\\sqrt u\\le2K$.\n+Throughout we use the normalization and cell grid of the [proof](proof.md). The one-particle Laplacian has off-diagonal entries $-1$ on nearest-neighbor bonds and diagonal 6. The interaction on a configuration is $u\\sum_x n_x(n_x-1)/2$. The temperature $\\tau$ satisfies $0<\\tau\\le c_T u$ for a sufficiently small fixed $c_T>0$, the particle number is $N=V=L^3$, and $u$ is small. For fixed large $K$, let $n=\\lfloor L\\sqrt u/K\\rfloor$, $s=L/n$, $m=s^3$ and $\\delta=s^2$. We use sufficiently large $L$ after fixing $u$, so $K\\le s\\sqrt u\\le2K$.\n@@\n- F_j^W-F_{j-1}^W\\le C_F u\\quad(1\\le j\\le 2V,\\ W\\ge0).             \\tag{1}\n+ F_j^W-F_{j-1}^W\\le C_F u\\quad(1\\le j\\le 2V,\\ 0\\le W\\le u).       \\tag{1}\n@@\n-Thus the entropy cost for $N$ is $o(uN)$. The free energy per particle is nondecreasing. In a symmetric state strong subadditivity on overlapping label sets makes the marginal entropies concave in the number of labels, starting at zero. Deleting a label keeps kinetic energy per particle, reduces interaction per particle and cannot reduce entropy per particle. Apply the variational principle to the resulting marginal. This proves the second assertion.\n+Thus the entropy cost for $N$ is at most $2c_T u N\\log 2$, which can be absorbed. The free energy per particle is nondecreasing. In a symmetric state strong subadditivity on overlapping label sets makes the marginal entropies concave in the number of labels, starting at zero. Deleting a label keeps kinetic energy per particle, reduces interaction per particle and cannot reduce entropy per particle. Apply the variational principle to the resulting marginal. This proves the second assertion.\n@@\n-For the third, distinguish one added label and give it the uniform mixture of the $H$ plane waves of kinetic energy at most $u$, with $H\\ge cVu^{3/2}$ by the frequency grid for sufficiently large $L$. In product with the old Gibbs state its added free energy is at most $u+u(j-1)/V-\\tau\\log H$, by the uniform diagonal. The partition function symmetric only on the old labels is at most $j$ times the fully symmetric partition function. Indeed the full permutation average of the nonnegative heat kernel includes those permutations fixing the distinguished label with relative weight $1/j$. Hence the remaining cost is at most $\\tau\\log(j/H)\\le Cu$. No exclusion or cutoff on the occupation is used.\n+For the third assertion use a heat-weighted creation operator estimate. Write $K_1=-\\Delta$, $K_{\\rm tot}=d\\Gamma(K_1)$, $Q=e^{-K_1/u}$ and $h=\\operatorname{Tr}Q\\asymp V u^{3/2}$ for sufficiently large $L$. The trace estimate follows from the quadratic dispersion on the frequency cube, and also holds at twice the heat time or half of it. Put $i=j-1$, and take expectations in the old Gibbs state of $i$ particles and potential $-W$. Denote the full number-preserving Hamiltonian with this potential by $\\mathcal H$. We have\n+$$\n+ \\langle K_{\\rm tot}\\rangle+u\\sum_x\\langle n_x^2\\rangle\n+ \\le C u(i+h).\n+$$\n+Indeed the uniform product trial costs at most $ui(i-1)/(2V)$. For the lower bound on the functional, the free grand partition sum with kinetic coefficient $1/2$ and fugacity $e^{-1}$ gives\n+$$\n+ \\tfrac12\\langle K_{\\rm tot}\\rangle-\\tau S\\ge\n+ -\\tau i-C\\tau\\operatorname{Tr}e^{-K_1/(2\\tau)}\\ge -u i-Cu h\n+$$\n+by the geometric sums over modes and $\\tau\\le u$. Use $W\\le u$ and retain the other half of the kinetic energy.\n+\n+Let $a_k$ denote the annihilator of the plane wave of energy $\\lambda_k$, and $q_k=e^{-\\lambda_k/u}$. Define\n+$$\n+ D=\\sum_k q_k\\langle a_k a_k^\\dagger\\rangle=h+\\langle d\\Gamma(Q)\\rangle,\\qquad\n+ A_1=\\sum_k q_k\\langle a_k[\\mathcal H,a_k^\\dagger]\\rangle.\n+$$\n+Then $D\\ge c(h+j)$, since $h\\ge1$ and for $i\\ge h$ Jensen on the normalized populations gives $\\langle d\\Gamma(Q)\\rangle\\ge i\\exp(-\\langle K_{\\rm tot}\\rangle/(iu))$. Also $A_1\\le C u(h+j)$. The kinetic part uses $\\lambda_k q_k\\le C u e^{-\\lambda_k/(2u)}$. The potential part has absolute value at most $u(h+i)$ by the trace term and $\\|WQ\\|\\le u$. With site annihilators $a_x$, the interaction part is\n+$$\n+ u\\sum_x\\left\\langle (a_x^2)^\\dagger a_x a(Q\\delta_x)+2Q_{xx}n_x\\right\\rangle .\n+$$\n+This follows by commuting $a(Q\\delta_x)$ past $a_x^\\dagger n_x$. The heat matrix is nonnegative and doubly stochastic, so\n+$$\n+ \\sum_x\\langle (a_x a(Q\\delta_x))^\\dagger a_x a(Q\\delta_x)\\rangle\n+ \\le\\sum_{x,y}Q_{xy}\\langle n_x n_y\\rangle\\le\\sum_x\\langle n_x^2\\rangle .\n+$$\n+Use convexity of the squared norm for the first inequality and the arithmetic mean of the squares for the second. Cauchy–Schwarz proves the asserted bound on the interaction part.\n+\n+Finally in consecutive energy eigenbases use weights $q_k e^{-E_\\alpha/\\tau}|\\langle\\gamma|a_k^\\dagger|\\alpha\\rangle|^2/(Z_i^W D)$, with $\\alpha$ in sector $i$ and $\\gamma$ in sector $j$. Their mean energy increment is $A_1/D$. The average of the exponential of minus the increment over $\\tau$ is at most $j Z_j^W/(D Z_i^W)$ since $d\\Gamma(Q)\\le j$ on the new sector. By Jensen this ratio is at least $\\exp(-A_1/(\\tau D))$, proving (1) with a uniform constant for $\\tau\\le c_Tu$.\n@@\n-by (1). Choose $\\eta$ small and then $K$ large. Applying the dimension bound in the first color and the sector entropy bound gives\n+by (1). Choose $\\eta$ small, then $K$ large and finally $c_T$ small enough to absorb the entropy cost $C\\tau |B|$ into the insertion gain. Applying the dimension bound in the first color and the sector entropy bound gives\n*** End Patch`))\ntext(new Date())",
+      "returned_utc": "2026-12-23T17:40:51.921Z",
+      "output": "{}\n\"2026-12-23T17:40:51.921Z\""
+    },
+    {
+      "time_utc": "2026-12-23T17:40:52.567Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1230",
+      "input": "await eval(load(\"bhcmd\"))(\"ls -l problems/PC-90677; sed -n '1,150p' problems/PC-90677/local.md\")",
+      "returned_utc": "2026-12-23T17:40:52.616Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:41:02.998Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2334",
+      "input": "text(await tools.apply_patch(String.raw`*** Begin Patch\n*** Update File: problems/PC-90677/paths.md\n@@\n-By Jensen, with respect to the free probability bridge before the cut, the integral of the cut and interaction weights for an added row is at least $p_D e^{-C_D(1+H)}$. The same lower bound holds with any subset of these additional interactions. Consequently the normalized single-row law under those existing interactions and the cut is dominated by a fixed constant times the cut bridge law. Inserting a missing pair between such an integrated row and a frozen path thus costs a factor at least $1-Cu$ by $e^{-x}\\ge1-x$. Conditioning on all other rows proves the same comparison inside a multirow integral. These insertions are applied to unconstrained cut integrals, with no conditioning on selection. A bounded cost for a whole row and a vanishing cost for a pair are essential distinct estimates.\n+Apply Jensen to the free bridge conditioned on the cut, then multiply by the cut probability. The integral of the cut and interaction weights for an added row against the original probability bridge is at least $p_D e^{-C_D(1+H)}$. The same lower bound holds with any subset of these additional interactions. Consequently the normalized single-row law under those existing interactions and the cut is dominated by a fixed constant times the cut bridge law. Inserting a missing pair between such an integrated row and a frozen path thus costs a factor at least $1-Cu$ by $e^{-x}\\ge1-x$. Conditioning on all other rows proves the same comparison inside a multirow integral. These insertions are applied to unconstrained cut integrals, with no conditioning on selection. The two estimates charge a bounded cost for a whole row and a vanishing cost for a pair.\n*** End Patch`))\nawait eval(load('s'))(\"sed -n '1397,1418p;1425,1465p;1554,1584p;1785,1807p' oai-dense.txt\",1690)",
+      "returned_utc": "2026-12-23T17:41:03.061Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:41:59.724Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1235",
+      "input": "await eval(load(\"bhcmd\"))(\"ls -l problems/PC-90677; shasum -a256 problems/PC-90677/*.md\")",
+      "returned_utc": "2026-12-23T17:41:59.770Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:42:26.313Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1236",
+      "input": "await eval(load('bhwrite'))(\"dilute.md\",String.raw`\n# Uniform extension toward zero density\n\nHere we give a variant of the [unit-filling proof](proof.md) that keeps the condensate fraction positive even as density decreases. The extra steps concern occupancy fluctuations and the dimension cost of a marked path. Fix a finite upper density $\\rho_+>0$. There exist $u_*,c_T,c_*>0$ such that\n$$\n \\frac{\\langle b_0^\\dagger b_0\\rangle}{N}\\ge c_*\n \\quad\\text{for}\\quad\n 0<\\rho=N/V\\le\\rho_+,\\quad 0<u\\le u_*,\\quad 0\\le\\tau\\le c_T u\\rho\n$$\nonce $L$ is sufficiently large depending on $u,\\rho$. For example one may take $L\\sqrt{u\\rho}$ larger than a fixed constant after choosing all cutoffs. The statement concerns the fraction of occupied particles, not their density in the constant mode. For each fixed sufficiently small $u$ the allowed positive temperatures are proportional to $\\rho$. The dilute lattice result of [Goel v5](https://github.com/david44hello/paper_bose-hubbard-condensation/blob/v5/paper/bose_hubbard_condensation_v5.tex) treats all repulsions bounded away from zero, including the hard core, with a temperature scale $\\rho/\\log(1/\\rho)$. The present argument uses the smallness of $u$.\n\nWrite $w=u\\rho$, $s=L/\\lfloor L\\sqrt w/K\\rfloor$, $\\delta=s^2$, $m=\\rho s^3=N/M$. Use these definitions throughout and keep $K$ large and fixed. We detail the modifications needed in the three proofs. In particular\n$$\n s^{-3}\\le C\\rho,\\qquad\n m\\ge c u^{-3/2},\\qquad \\sqrt w\\, m\\ge K^3/u .\n$$\n\n## 1. Energy in a box\n\nFor a rectangular box $B$ of side lengths comparable to $s\\ge2$ write $b=|B|$. In the sector with $n$ particles its Neumann kinetic and interaction energy obey\n$$\n K_B+\\tfrac u2\\sum_{x\\in B}n_x(n_x-1)\\ \\ge\\ c u\\, n(n-1)/b.        \\tag{D1}\n$$\nThis uses the three-dimensional point estimate in [Goel v5, §4, Canonical free energies](https://github.com/david44hello/paper_bose-hubbard-condensation/blob/v5/paper/bose_hubbard_condensation_v5.tex). On a subbox of side comparable to $r\\ge2$, its Neumann form $\\mathcal D$ satisfies\n$\\|f\\|^2\\le C r^3(\\mathcal D(f)+|f(y)|^2)$\nuniformly in $y$. Indeed each normalized cosine eigenfunction has squared sup norm at most $C r^{-3}$, and the nonconstant eigenvalues dominate $c|k|^2/r^2$ for the integer mode indices. The squared deviation from the mean at any point is bounded by the energy times\n$C r^{-1}\\sum_{0<|k|\\le Cr}|k|^{-2}\\le C$,\nby Cauchy–Schwarz. This proves the estimate by comparing all values with $f(y)$.\n\nThe assertion is trivial if $n\\le1$. For $n\\ge2b$ use $\\sum n_x^2\\ge n^2/b$. For $2\\le n<2b$, subdivide each side into $q=\\max(1,\\lfloor c_0 n^{1/3}\\rfloor)$ almost equal intervals with fixed small $c_0>0$. Then $q^3\\le n/2$, and the subboxes have side lengths comparable to $(b/n)^{1/3}$ and at least two for large $s$. Drop edges between subboxes and work in sectors assigning the labeled coordinates to subboxes. There are at least $n/4$ disjoint pairs of labels in the same subbox. For each, the point estimate in its first coordinate with $y$ its second position charges $cu n/b$ to its kinetic and coincidence energy since $u\\le1$. This proves (D1).\n\nApplying (D1) on disjoint grid cells, dropping the intervening edges, gives a lower bound $cu\\rho N$ on the $N$-particle energy by $\\sum n_Q^2/|Q|\\ge N^2/V$ and $N s^{-3}=o(\\rho N)$ uniformly as $u\\downarrow0$. One may reserve a fixed fraction of kinetic energy for entropy. In fact for a state on $i$ particles supported in $\\Omega$, any fixed $\\alpha>0$, the ideal grand partition estimate gives\n$$\n \\alpha\\langle K_{\\rm tot}\\rangle-\\tau S\n  \\ge -\\tau i-C_\\alpha\\tau |\\Omega|(V^{-1}+\\tau^{3/2}).           \\tag{D2}\n$$\nUse fugacity $e^{-1}$ and the on-diagonal heat bound of the torus, which also bounds the kernel killed on exiting $\\Omega$. Since $V^{-1}+\\tau^{3/2}\\le C\\rho$, this proves the free-energy lower bound (1) with $u$ replaced by $w$ when $c_T$ is sufficiently small. The monotonicity argument is unchanged.\n`)",
+      "returned_utc": "2026-12-23T17:42:26.352Z",
+      "output": "[no text returned]"
+    },
+    {
+      "time_utc": "2026-12-23T17:42:54.890Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2335",
+      "input": "await eval(load('put'))(\"problems/PC-90677/proof.md\",String.raw`# From local estimates to canonical condensation at unit filling\n\n## 1. Statement and normalization\n\nOn the periodic cubic lattice of side $L$ let $V=L^3$, $N=V$. Divide the original Hamiltonian by the hopping $t$ and add $6N$. The resulting Hamiltonian on the symmetric subspace of the labeled tensor product is\n$$\n          \\mathcal H_N=\\sum_{i=1}^N(-\\Delta_i)\n                        +u\\sum_{i<j}\\mathbf1_{\\{x_i=x_j\\}},\n \\qquad u=U/t,\\qquad \\tau=T/t,\\qquad \\beta=1/\\tau .\n$$\nHere $T$ is physical temperature in energy units. The number of ordered nearest-neighbor hops per site is six. With $u_0$ the normalized constant orbital write\n$q_0=N^{-1}\\langle a^\\dagger(u_0)a(u_0)\\rangle$. This is precisely the condensate density in the question at unit filling.\n\n**Theorem.** There are absolute constants $u_*,c_T,c_*>0$ such that for every $0<u\\le u_*$ and every sufficiently large $L$ depending on $u$,\n$$\n                     q_0\\ge c_* \\qquad(0\\le\\tau\\le c_Tu).\n$$\nAll local Hilbert spaces are unrestricted. For the finite calculations the sector constraint itself makes the space finite.\n\nWe adapt the opening and cross comparison of [OpenAI, §§8–10](https://github.com/openai/math/blob/main/preprints/A-density-uniform-condensate-bound-for-dilute-Bose-gases-September-27-2026/paper.pdf) (O) and its lattice version [Goel v5, §5](https://github.com/david44hello/paper_bose-hubbard-condensation/blob/v5/paper/bose_hubbard_condensation_v5.tex) (G). The gas-independent route lemmas of O are used as mathematical inputs. The local estimates in [local.md](local.md) and [paths.md](paths.md) replace the dilute-gas assumptions and the hard-core endpoint restrictions. We detail how they enter, in particular the effect of replacing paths on the selection probabilities.\n\n## 2. Scales and route inputs\n\nFor $0<\\tau\\le c_Tu$ take $n=\\lfloor L\\sqrt u/K\\rfloor$, $s=L/n$, $M=n^3$, $m=N/M=s^3$ and $\\delta=s^2$. Grid cells have boundaries $\\lfloor is\\rfloor$ in each coordinate. Their sizes are $(1+O(1/s))m$. Use torus sup distances, in cell units for cells. We take $K$ large by [local (6)](local.md), $c_T$ sufficiently small for those estimates and $4K^2c_T<1/2$. Thus $\\beta>2\\delta$. We can use a slab of duration $\\delta$ with an outer kernel of duration $\\beta-\\delta$.\n\nHere are the purely geometric inputs of O, Lemmas 8.1 and 8.2. For all large $n$, at least a fixed fraction $\\upsilon>0$ of ordered cell pairs $(a,b)$ are admissible, with distinct endpoints. For each such pair O constructs a law of nearest-neighbor skeletons from $a$ to $b$. For two independent samples $\\gamma,\\gamma'$ let $J_0$ count occurrences on either within $R_*$ of the other, in both directions. Let $S_B=\\sum_{z\\in\\gamma}\\exp(-d(z,\\gamma')/B)$. Uniformly in pairs and $n$,\n$$\n \\mathbb E e^{\\alpha J_0}\\le C,\\quad \\alpha=c_{\\rm hit}/(1+R_*)^2,\\qquad\n \\mathbb E e^{\\xi(B)S_B}\\le C_B\\quad(B>0),                       \\tag{9}\n$$\nwhere $c_{\\rm hit},\\xi(B)>0$. Decrease $c_{\\rm hit}$ so that $\\alpha\\le1$. Use $R_*=1000R$, $R=D+30$, $\\varepsilon=\\alpha/20$, choosing $D$ sufficiently large and then $J_0$ of the site cap in [paths.md](paths.md) and $H$ as specified there. In this file we call that cap $2J_{\\rm site}$ to distinguish it from the encounter count.\n\nGiven a set of bad cells, reject if a nearest-neighbor component has size at least $n/4$ or an endpoint lies in a component with its holes filled. Otherwise O's deterministic detour and loop erasure returns a simple path with sup steps of one through good cells. Its vertices are skeleton vertices or exterior neighbors of a bad component hit by the skeleton, at most six detour vertices per cell of that component. Removing any whole components missed by the accepted skeleton preserves acceptance and the output path. We use exactly these properties.\n\nUse unusable cells of [paths §3](paths.md) as bad cells. By (8) the probability of geometric rejection for given endpoints is bounded by\n$$\n        M(Cq_{\\rm cl})^{\\lceil n/4\\rceil}\n           + C\\sum_{k\\ge1}(k+1)^3(Cq_{\\rm cl})^k .\n$$\nIndeed connected sets containing a root are bounded in number by $C^k$ by tree walks, large sets contain connected subsets of the threshold size, and a filled small component lies in its lifted bounding box. The bound is small for small $u$ and large $n$.\n\n## 3. Opening the trace\n\nWrite $S,Y$ for slab starts and outer ends. Keep the same symmetric closing kernel from $Y$ to $S$, divided by $Z_N$, in all measures. For a finite positive measure $\\mu$, choose a label $i_0$ with weight $1/N$ and replace its **inner** end by a uniform site $z$ with weight $1/V$, leaving $Y$ unchanged. Sum over all $S,Y$ and use the interacting slab kernel to these inner ends. Add a dummy site $x$ uniformly in the cell $a$ of $Y_{i_0}$. Its total conditional mass is one. The mass of $\\mu$ is $q_0$, since the replacement inserts the constant-orbital projection in that slot, averaged over slots.\n\nConstruct a second measure $\\nu$ starting with the closed probability law $C$ of [paths §1](paths.md) and two independent uniform sites $x,z$ in the full torus. Denote their cells by $a,b$. Require admissibility and successful adaptation of a skeleton. Also require the two dummy end scores in $C$ to be at most $H$. By (8), the rejection estimate and the uniform-site bound of [paths §3](paths.md), its accepted mass is at least $\\upsilon/2$ after increasing $H$ and taking $u$ small, $L$ large. Here the pair probabilities are $(1+O(1/s))/M^2$.\n\nAlong the adapted path choose one eligible label independently and uniformly at each cell according to its outer end. This gives an ordered tuple $I$ with first label $i_0$. Write $h_\\gamma(C,I)$ for the product of selection probabilities, including acceptance and path indicators. Replace the starts by $p_I S$, where each label on the tuple receives the cyclic predecessor's start. Replace the inner end of $i_0$ by $z$. Resample the tuple paths from their interacting conditional measure with these endpoints, on the cuts of [paths §4](paths.md), keeping all other paths fixed. The displacements are at most $(D+10)s$ by the short-path condition and adjacency, including the last start moved to the first label ending at $z$. Every proposal integral is positive.\n\nFor any state $X$ let $dW_I^X$ be the product of unnormalized free bridge measures on $I$ times each interaction weight touching $I$ once, with complement paths fixed. Write $c_I^X$ for the cut indicator and $Z_I(X)=\\int c_I^X dW_I^X$. The density at an open state $O$ is\n$$\n f(O)=\\frac{d\\nu}{d\\mu}(O)\n =m_a\\mathbb E_\\gamma\n \\sum_{I:\\ {\\rm first}(I)=i_0}\\frac{c_I^O}{Z_I(O)}\n                    \\int h_\\gamma(\\widehat C,I)dW_I^{\\widehat C},\n \\qquad m_a=N|a|/V ,                                             \\tag{10}\n$$\nwith inverse starts $p_I^{-1}S^O$, inner ends $Y$ and the same complement for $\\widehat C$. Omit terms without an accepted witness. This follows by the permutation change of variables, invariance of the closing kernel under start permutation and cancellation of the resampling weights with those of $\\mu$. The two site weights and first-label weight leave the factor $N|a|/V$. Coincident sites give no factorials since the change is on labeled tuples.\n\nWe prove $\\int f^2d\\mu\\le C$ independently of volume, temperature and small $u$. This implies $q_0\\ge\\upsilon^2/(4C)$ by Cauchy–Schwarz.\n\n## 4. Comparing two paths\n\nEvaluate $\\int f d\\nu$. Let $I'$ on $P'$ for skeleton $\\gamma'$ produce $O$ from $C$. Let $I$ on $P$ for the independent skeleton $\\gamma$ be used in (10). Both start with $i_0$. Let $e$ be the last label of $I$. With outer ends $Y$ fixed throughout, the assignments are\n\n| State | Starts | Inner ends |\n|---|---|---|\n| $C$ | $S$ | $Y$ |\n| $O$ | $p_{I'} S$ | $Y$ with slot $i_0$ changed to $z$ |\n| $\\widehat C$ | $p_I^{-1}p_{I'} S$ | $Y$ |\n| reverse $B$ | $p_I^{-1} S$ | $Y$ with slot $e$ changed to $x$ |\n\nPartition the slots by\n$$\n h=I\\cap I',\\quad d=h\\cup\\operatorname{pred}_I(h),\\quad\n j=I\\setminus d,\\quad l=I'\\setminus h,\\quad \\mathcal L=(I\\cup I')^c .\n$$\nThus $e\\in d$ and $|d|\\le2|h|$. Let $J$ count near occurrences on the two paths as in (9). With common sums, closing kernel and site factors suppressed, the integrand is\n$$\n dW(C)\\,h_{\\gamma'}(C,I')\\,\n \\frac{c_{I'}^O\\,dW_{I'}^O}{Z_{I'}(O)}\n \\frac{c_I^O}{Z_I(O)}\\, dW_I^{\\widehat C}\\, h_\\gamma(\\widehat C,I),\n                                                                    \\tag{11}\n$$\nwhere $dW(C)$ is the full interacting slab measure.\n\nOn nonzero contributions all selected paths in all witnesses and $O$ are on their cuts by selection or resampling. Every selected start and ordinary end has score at most $H$ against the untouched $\\mathcal L$. Indeed the two selections cover the starts on the union as a multiset, since $p_{I'}$ permutes only its own starts, and each ordinary end is selected in at least one witness. Dummy ends are tested as well. Scores only decrease by restricting the background. For $B$ a successor on $I$ either belongs to $h$, so its start in $C$ was eligible, or its start agrees with that used on the predecessor in $\\widehat C$. The slot $e$ takes the first start in $C$ and ends at $x\\in a$. Thus all reverse displacements too are at most $(D+10)s$. By simplicity a cell has at most two selected outer slots and at most one extra inner end. Every row on its cut can meet at most $C_R$ other selected rows.\n\nFactor out the free nearest-lift kernel from each selected cut measure, using free probability bridges thereafter. In the ratio to $B$ the net factor is at most $e^{C|h|}$. To check, the factors on $I'$ in $O$ cancel its first normalizer. On $I$ the $\\widehat C$ numerator and $O$ denominator cancel against the change from $C$ to $B$ on $j$ since $O_j=C_j$ and $\\widehat C_j$ has the $B_j$ endpoints. Other unchanged factors cancel. On $d$ the numbers of factors match and each is comparable to $s^{-3}$.\n\nWrite $Z[A,X]$ for the cut integral in these probability bridges with internal interactions on group $A$ and interactions only to $\\mathcal L$ outside it, using endpoints of $X$. By [paths §4](paths.md) the two stripped normalizers in (11) are bounded below respectively by\n$$\n           Z[l,O]e^{-C|h|-CuJ},\\qquad Z[j,C]e^{-C|h|-CuJ}.          \\tag{12}\n$$\nFor the first, restore missing pairs from $l$ to frozen $j,d\\setminus h$, then insert $h$ as whole rows. For the second, restore the pairs from $j$ to frozen $l$, then insert $d$. Pairs between $j$ and $l$ can interact only within end-cell distance $2R+5$, so number at most $C_R J$. Pairs involving $d$ cost only $O_R(|h|)$ in the exponent. Each restored pair involving an integrated row costs a factor at least $1-Cu$ and each inserted row at least a fixed positive constant. This proves (12).\n\nKeep in the numerator the internal weight of $\\mathcal L$ and the group weights (including interactions with $\\mathcal L$) of $C_j,C_l,O_l,\\widehat C_j$. Discard the other interaction weights by positivity, retaining all original indicators for now. Thus $C_j,O_l$ have normalized group laws and $C_d,O_h,\\widehat C_d$ have at most free probability weights. The candidates for $B_l,B_j$ are $C_l,\\widehat C_j$.\n\nLet $j_n$ consist of slots of $j$ within end-cell distance $2R+5$ of $l$. Fix the endpoints, tuples, skeletons and paths, meaning here the **cell paths**, and the following trajectory data only:\n$$\n                 \\mathcal L,\\qquad C_l,\\qquad \\widehat C_{j\\setminus j_n}.\n$$\nIf the remaining integral has no witness its contribution is zero. Otherwise allow every cut replacement of $B_{j_n},B_d$. The weights of $C_l,\\widehat C_j$ together with the untouched weight can be restored to the full $B$ measure at cost at most $\\exp(C|h|+CuJ)$ after integration in these replacements. Indeed first insert the $j_n$ to $l$ pairs, one at a time with the $j_n$ row integrated. Then insert the $d$ rows. No other $j$ to $l$ pair can meet. This argument concerns weights only. The next step treats the selection factors that are needed to make this comparison legitimate.\n\n## 5. Selection on every replacement\n\nIn $B$ count ends and end multiplicities with $Y$ and mark $e$ ineligible. Scores use actual trajectories. Write $S_0,S_1$ for the sets failing the ordinary and stricter tests of [paths §3](paths.md). For every cut replacement as above,\n\n- the unusable sets in both witnesses are subsets of $S_1$,\n- the tests and individual choice factors of $C$ agree with $B$ outside distance $R_*$ of $P$, and those of $\\widehat C$ agree outside that distance of $P'$.\n\nIndeed the changed trajectories for $C$ are confined to $I$, and those for $\\widehat C$ to $l,d,j_n$. Their outer cells are respectively on $P$ or within $2R+5$ of $P'$ (predecessors are adjacent except for the wrap, whose last cell is also on $P'$). The two exceptional endpoint cells are on both paths. At each cell there are at most two changed slots. The start multiset and outer ends stay fixed, so multiplicities for unchanged slots are identical. Each score at a short unchanged slot changes by at most $C_Ru$ by the spatial cutoff and the per-path bound. Only a bounded number of changed trajectories can enter its score. For small $u$ this is less than $H/2$ and $2\\le\\varepsilon b_-m/2$. Thus passing the stricter test in $B$ implies ordinary usability in both witnesses. Beyond $R_*$ even the score contributions are identical, since changed trajectories stay within $Rs$ of their inner ends, short anchors are within $Ds$ of their outer cell and scores use radius $3Rs$. A long unchanged trajectory fails eligibility anyway.\n\nThese are the hypotheses for the path lists in O, Lemma 10.3. In $S_1$ join cells within $K_b=2R_*+10$. Let $b_{\\rm tot}$ count the cells in components within distance $R_*+2$ of both skeletons. The lists depend only on $B,e,\\gamma,\\gamma'$ and the endpoints. They contain our two paths on **every** replacement. The number of pairs is at most $4^{b_{\\rm tot}}$ and each satisfies\n$$\n                       J\\le J_0+C_R b_{\\rm tot}.                   \\tag{13}\n$$\nIn brief, on components near both skeletons guess arbitrary bad subsets for each path. On the other components intersecting its skeleton use $S_0$ and ignore all remaining components. The far equality and the detour rule justify this since a detour of the opposite path near such a component would connect it to an obstacle hit by the opposite skeleton. Each extra near occurrence outside the skeleton count involves a detour in a component near both skeletons or its bounded neighborhood, giving (13) by simplicity and the detour size bound.\n\nFor each occurrence farther than $R_*$ from the opposite path keep the exact factor, the eligible indicator divided by the eligible count, set to zero for zero count. By the far equalities these factors agree with those evaluated in $B$ for every witness and every replacement. Their product is therefore common on the fixed data. For near occurrences use $[(1-\\varepsilon)n_Q(Y)]^{-1}$ and retain the count restrictions along both paths. Now factor the far product out, integrate the normalized and free extra laws for at most one and perform the weight restoration of §4. The laws normalized by (12) depend only on the fixed endpoints and $\\mathcal L$. On every replacement we can put back the list indicator and far product. Extend the nonnegative integral to the uncut reverse measure. This proves the integrated comparison, with loss $\\exp(C|h|+CuJ)$ and the stated far and near factors. There is no constant charged at every step of a long path.\n\n## 6. Summation under the reverse insertion\n\nChange variables from $S$ to the reverse starts and group by $e$. At fixed $B,e$ the lists no longer depend on other labels. Each far occurrence sums to at most one. Remove the factor $(1-\\varepsilon)^{-J}$. At an ordinary common cell the two choices weighted by $e^C$ for equal labels give $1+(e^C-1)/n_Q$. At $a$ the labels must agree giving $e^C/n_a$. At $b$ one is fixed giving $[1+(e^C-1)/n_b]/n_b$. A single near occurrence sums to one. Thus including the pair costs each listed pair contributes at most\n$$\n               C m^{-2} e^{\\kappa J},\\qquad\n               \\kappa=2\\varepsilon+C(u+m^{-1}).\n$$\nUsing (13), summing the lists and integrating $z$ gives an additional factor $e^{C'b_{\\rm tot}}|b|/V$ with $J$ now replaced by $J_0$. Since $m_a m^{-2}|b|/V\\le C/N$, the sum over $e$ and the original $x$ weight $1/V$ yield the reverse insertion measure $\\mu_{ab}$ with slot averaged by $1/N$, outer end in $b$, new inner end in $a$ uniform with weight $1/V$ per site. This is the unnormalized restriction to those cells. Consequently\n$$\n \\int f^2d\\mu\\le C\\sum_{a,b\\ {\\rm admissible}}\n \\mathbb E_{\\gamma,\\gamma'}\\left[e^{\\kappa J_0}\n             \\int e^{C'b_{\\rm tot}}d\\mu_{ab}\\right].             \\tag{14}\n$$\n\nFor a symmetric event $E$ on actual trajectories,\n$$\n \\mu_{ab}(E)\\le C M^{-2}\\mathbb P_{\\rm cl}(E)^{1/4}.             \\tag{15}\n$$\nTo verify this let $K_E$ be the tested interacting slab kernel with actual ends indexing rows and $B_E=K_E e^{-(\\beta/2-\\delta)\\mathcal H_N}$ on the symmetric space. By summing the replaced label,\n$$\n NV Z_N\\mu_{ab}(E)\n =\\operatorname{Tr}e^{-\\beta\\mathcal H_N/2}a^\\dagger(\\mathbf1_b)a(\\mathbf1_a)B_E.\n$$\nApply Hilbert–Schmidt Cauchy–Schwarz. The first squared norm is at most $|b|Z_N\\langle n_b\\rangle\\le C m^2Z_N$. The second is bounded by $|a|\\operatorname{Tr}B_E^* n_a B_E$. Replacing the adjoint tested slab by the untested one increases this last trace by entrywise positivity. The result before the factor $|a|$ is $Z_N\\mathbb E_{\\rm cl}(n_a\\mathbf1_E)\\le C Z_N m\\mathbb P_{\\rm cl}(E)^{1/2}$ by [local (4)](local.md). Since $m^2/(NV)=M^{-2}$ we get (15).\n\nTo use (15), replace the exceptional outer end by its actual end for counting and for the multiplicity threshold. This shifts counts by at most one and affects at most $2(2J_{\\rm site}+1)$ other multiplicity flags at the two sites. Scores already use the actual trajectories. Allow also slot $e$. Thus for large $m$ any cell in $S_1$ is defective under the symmetric test, by the slack in the counts and fractions. By (8) and (15) the reverse mass of any $k$ specified cells lying in $S_1$ is at most $CM^{-2}q_{\\rm cl}^{k/4}$, also valid for $k=0$.\n\nExpand the exponential of $C'b_{\\rm tot}$ as a product of one plus the excess factor per qualifying component. The components in a term are disjoint, so the preceding bound applies to their union. In the resulting numerical sum drop disjointness. A component of size $k$ must have a root near a skeleton occurrence $z\\in\\gamma$ and $d(z,\\gamma')\\le 2(R_*+2)+K_b k$. At most $C_R^k$ connected sets can be so rooted. Bounding the distance indicator by $\\exp([2(R_*+2)+K_bk-d(z,\\gamma')]/K_b)$ and using the exponential series for unordered collections gives\n$$\n        \\int e^{C'b_{\\rm tot}}d\\mu_{ab}\n              \\le C M^{-2}\\exp(\\vartheta S_{K_b}),\\qquad\n        \\vartheta\\le C_R\\sum_{k\\ge1}(C_R e^{C'+1} q_{\\rm cl}^{1/4})^k\n              \\longrightarrow0 .\n$$\nAll constants in restoration and selection have been fixed before decreasing $u$. Thus $2\\kappa\\le\\alpha$ and $2\\vartheta\\le\\xi(K_b)$ for small enough $u$. Apply Cauchy–Schwarz and (9) in (14) and sum at most $M^2$ pairs. This finishes the second moment proof.\n\nThe bound is uniform down to arbitrarily small positive $\\tau$. At fixed $L,N$ the connected hopping graph gives a unique ground state by Perron–Frobenius and its expectation is the limit as $\\tau\\downarrow0$. This gives the zero-temperature statement with the same constants. Returning to the original units one can take $r_0=1/u_*$ and inverse temperature threshold $1/(c_T U)$, without a grand-canonical adjustment.`)\ntext(new Date())",
+      "returned_utc": "2026-12-23T17:42:54.930Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:43:02.952Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1237",
+      "input": "store(\"bhappend\", \"async(name,body)=>{await eval(load('bhcmd'))('cat >>'+load('bhroot')+'/'+name+\\\" <<'__BHS__'\\\\n\\\\n\\\"+body.trim()+\\\"\\\\n__BHS__\\\\n\\\")}\")\nawait eval(load(\"bhappend\"))(\"dilute.md\",String.raw`\n## 2. Energy to add a particle\n\nThe upper increment bound in [local.md](local.md#1-canonical-energy-estimates) now reads\n$$\n             F_j^W-F_{j-1}^W\\le C_F w,\\qquad\n                   1\\le j\\le 2N,\\quad 0\\le W\\le w.                \\tag{D3}\n$$\nIn its proof use $Q=e^{-K_1/w}$ and $h=\\operatorname{Tr}Q\\asymp V w^{3/2}$. The product trial costs $O(wi)$ with $i=j-1$. The same grand partition estimate gives\n$$\n \\langle K_{\\rm tot}\\rangle+\n u\\left\\langle \\sum_x n_x(n_x-1)\\right\\rangle\\le Cw(i+h).\n$$\nThis suffices for the bound $D\\ge c(h+j)$ and the kinetic and potential parts of $A_1\\le Cw(h+j)$.\n\nFor the interaction part observe\n$$\n \\left\\langle \\sum_{x,y}Q_{xy}n_x n_y\\right\\rangle\n   \\le C s^{-3}\\sum_B\\langle n_B^2\\rangle\n   \\le C\\rho(i+h).                                               \\tag{D4}\n$$\nHere $B$ ranges over the grid cells. For the first inequality,\n$Q_{xy}\\le C_K s^{-3}\\exp(-c\\,d_{\\rm cell}(B_x,B_y))$\nwith $B_x$ the cell of $x$ and $d_{\\rm cell}$ the periodic sup distance of cell indices. This follows by the same half-time heat and excursion bounds as in [paths.md](paths.md#1-closed-paths-and-excursions), at time $1/w$ comparable to $s^2$ for fixed $K$. Sum the resulting cell pairs by $2ab\\le a^2+b^2$ and exponential decay. The second inequality follows from (D1) summed over cells and the energy estimate, using $s^{-3}\\le C\\rho$ for the remaining linear term. To avoid any dependence of $C_F$ on $K$, use here a separate auxiliary grid with $K=1$. Then all comparison constants in (D4) are absolute.\n\nBy Cauchy–Schwarz as in the original proof, the normally ordered interaction sum costs at most\n$$\n u\\left(\\left\\langle\\sum_x n_x(n_x-1)\\right\\rangle\n \\left\\langle\\sum_{x,y}Q_{xy} n_xn_y\\right\\rangle\\right)^{1/2}\n \\le Cw(i+h).\n$$\nThe diagonal terms cost $O(u w^{3/2}i)=O(wi)$ by $Q_{xx}=h/V$. This proves (D3) by the same spectral Jensen argument.\n\n## 3. Position and path tests\n\nThe counterpart of the [local bound (2)](local.md#2-a-local-bound-with-a-quadratic-term) is\n$$\n \\mathcal F^W(\\sigma)-F_j^W\\ \\ge\\\n Aw\\langle n_\\varphi\\rangle+\n c u\\Big\\langle\\sum_{x\\in B}n_x(n_x-1)\\Big\\rangle-C_A w\\rho |B|.\n$$\nIndeed in the first color reserve fixed positive fractions of the energy for (D2), the displayed factorial moment and (D1). For $i$ particles supported on a union of cells of volume $V'$ the last part gives at least $cu i^2/V'-Cu s^{-3}i$, hence any fixed multiple of $wi$ minus a corresponding constant times $w\\rho V'$ by completing the square. Use cell covers of volume at most $C(t+4)^3|B|$ at mask radius $ts$. The error $C\\tau(1+\\sum_i i w_i)$ from sector entropy is absorbed since $\\rho |B|\\ge c m$. Use (D3) for the other color. In particular Gibbs means on test sets are $O(\\rho|B|)$.\n\nThe [tilt identity (3)](local.md#3-tilt-and-upper-tails) is unchanged. For (4) we obtain $\\log\\mathbb E e^{2\\lambda n_\\varphi}\\le C\\lambda\\rho|B|$. For (5) take $0\\le\\lambda\\le\\sqrt w$ and replace $\\eta|B|$ by $\\eta\\rho|B|$. The factorial moment bound under the tilted law is $C\\rho^2 |B|$, and $(n-J_0)_+\\le n(n-1)/J_0$ for integer $J_0\\ge1$. Since $\\rho\\le \\rho_+$, choosing $J_0$ sufficiently large now gives the bound $\\exp(-c_\\eta\\sqrt w\\,\\rho |B|)$. For the [lower tail (6)](local.md#4-lower-tail) insert $k=\\lfloor\\eta\\rho|B|\\rfloor$ particles, costing $C k/s^2+Cu k^2/|B|$. The gain is $cwk$ by (D3) and the free-energy lower bound. Control the first-color entropy by (D2), choose $c_T$ after $\\eta,K$, and use the same negative tilt to prove (6) at the new $m$.\n\nIn the [marked-path argument](paths.md#1-closed-paths-and-excursions), replace $m$ in the geometric estimate for $|\\Omega_{Qh}|$ by $s^3$. Add to each marked one-body Hamiltonian $H_{Qh}$ the Neumann lattice Laplacian on that box. It commutes with the constant projection and has nonnegative heat kernel, so the refresh part of the semigroup and its lower bound are preserved. In the conjugation argument these additional edges have the same increment loss as the old edges, bounded by $C\\Sigma/\\delta$. The original-color potential now obeys $W\\le w$ and its partition cost is at most $C\\beta mb\\Sigma/\\delta$ by the new mean bound. The marked gap pays the increment $C_Fw$ since $w\\delta\\le4K^2$. For the logarithm of the marked partition sum use the Neumann heat trace in place of the box dimension,\n$$\n \\operatorname{Tr}e^{-\\beta K_{\\Omega_{Qh}}}\n      \\le C(1+h)^3 ,\n$$\nsince the side lengths are at most $C(1+h)s$ and $\\beta\\ge2s^2$. This follows by summing the cosine frequencies on each side, or periodic frequencies in directions where the box fills the torus. Thus the logarithmic cost is at most $Cb\\Sigma$ by geometric summation over modes, and (7) holds.\n\nThe [two scores](paths.md#3-scores-and-selection) have total bound $2J_0 u\\int n_{B'}(t)dt$ on the low-multiplicity labels as before. The test-set volume is now $O_D(s^3 b)$, and the typical time average is $O_D(mb)$ by the new (4). Since $u\\delta$ need not stay bounded, the multiplicity threshold alone does **not** make this score bound uniform in $\\rho$.\n`)",
+      "returned_utc": "2026-12-23T17:43:03.001Z",
+      "output": "[no text returned]"
+    },
+    {
+      "time_utc": "2026-12-23T17:43:03.842Z",
+      "speaker": "main",
+      "event": "commentary",
+      "ref": "main.2337",
+      "text": "Für die Bose-Hubbard-Aufgabe steht jetzt ein Beweisentwurf für den Grundzustand und für tiefe positive Temperaturen. Beim erneuten Prüfen konzentriere ich mich auf die Stelle, an der viele einzelne Pfadänderungen zusammenkommen. Die Schranke muss auch dann gelten, wenn das Gitter beliebig groß wird."
+    },
+    {
+      "time_utc": "2026-12-23T17:43:09.966Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1239",
+      "input": "await eval(load(\"bhcmd\"))(\"cd problems/PC-90677; shasum -a 256 *.md; cat proof.md\")",
+      "returned_utc": "2026-12-23T17:43:10.046Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:43:27.838Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1240",
+      "input": "await eval(load(\"bhcmd\"))(\"cd problems/PC-90677; cat local.md paths.md\",{max_output_tokens:7600})",
+      "returned_utc": "2026-12-23T17:43:27.874Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:43:35.554Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2343",
+      "input": "await eval(load('s'))(`python3 - <<'PY'\nimport json\np=json.load(open(\"contributions-1744.json\"))\nx=next(x for x in p['problems'].values() if x['no']==90677)\nprint(x['statement'][2600:])\nprint(x['best_known'][3000:4750])\nPY`,1030)\ntext(load('g5').split('\\n').filter(l=>l.includes(\"section{\")&&!l.startsWith('\\\\sub')).slice(0,8))",
+      "returned_utc": "2026-12-23T17:43:35.657Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:43:56.742Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2344",
+      "input": "text(await tools.apply_patch(String.raw`*** Begin Patch\n*** Update File: problems/PC-90677/proof.md\n@@\n-- the tests and individual choice factors of $C$ agree with $B$ outside distance $R_*$ of $P$, and those of $\\widehat C$ agree outside that distance of $P'$.\n+- the usability, eligibility indicators and individual choice factors of $C$ agree with $B$ outside distance $R_*$ of $P$, and those of $\\widehat C$ agree outside that distance of $P'$.\n@@\n The bound is uniform down to arbitrarily small positive $\\tau$. At fixed $L,N$ the connected hopping graph gives a unique ground state by Perron–Frobenius and its expectation is the limit as $\\tau\\downarrow0$. This gives the zero-temperature statement with the same constants. Returning to the original units one can take $r_0=1/u_*$ and inverse temperature threshold $1/(c_T U)$, without a grand-canonical adjustment.\n+\n+## 7. Other fixed positive fillings\n+\n+The same condensate **fraction** theorem holds uniformly on each fixed interval $0<\\rho_-\\le N/V\\le\\rho_+<\\infty$ with constants allowed to depend on both endpoints. Here are the changes.\n+\n+- In local (1) use boxes with sides $l$ or $l+1$ for a fixed $l$ with $l^3\\ge 4/\\rho_-$. There are at most $N/4$ boxes. The two-particle minimum is positive on the finite list of shapes as before. The entropy cost is at most $C_{\\rho_-}c_T uN$. The insertion estimate up to $j\\le(\\rho_++1)V$ uses the uniform product cost $ui(i-1)/(2V)\\le C_{\\rho_+}ui$. Thus (2)–(6) follow with the same proof, the added number in the lower-tail estimate being at most $V$.\n+- Keep $m=s^3$ throughout. Cell count thresholds and constants in (7)–(8) can depend on the interval. The uniform-site score average is at most $\\rho_+u\\delta/2$, and the mark trace needs only insertion up to $N$. The cut and interaction estimates are unchanged.\n+- In (10) use the exact $m_a=N|a|/V\\asymp m$. We have $m_a m^{-2}|b|/V\\le C_{\\rho_+}/N$ and $m^2/(NV)\\le \\rho_-^{-1}M^{-2}$. The first norm in (15) uses $\\langle n_b\\rangle=(N/V)|b|$. These changes only alter fixed constants. At these fillings the zero-mode density equals $(N/V)q_0$.\n+\n+This extension supplies no uniform estimate as the filling tends to zero or infinity.\n*** End Patch`))\ntext(new Date())",
+      "returned_utc": "2026-12-23T17:43:56.795Z",
+      "output": "{}\n\"2026-12-23T17:43:56.789Z\""
+    },
+    {
+      "time_utc": "2026-12-23T17:44:19.535Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2345",
+      "input": "await eval(load('put'))('problems/PC-90677/check.py',`\"\"\"Small exact checks for local.md (1) and proof.md Sections 4-6.\"\"\"\nfrom collections import Counter\nfrom itertools import permutations, product\nfrom fractions import Fraction\n\n\ndef apply_to(poly, op):\n    result = Counter()\n    for m, coefficient in poly.items():\n        for out, c in op(m):\n            result[out] += coefficient * c\n    return {m: c for m, c in result.items() if c}\n\n\ndef create(i):\n    def operation(m):\n        yield tuple(x + int(k == i) for k, x in enumerate(m)), 1\n    return operation\n\n\ndef remove(i):\n    def operation(m):\n        if m[i]:\n            yield tuple(x - int(k == i) for k, x in enumerate(m)), m[i]\n    return operation\n\n\ndef interaction(poly):\n    return {m: c*sum(x*(x-1)//2 for x in m) for m, c in poly.items()}\n\n\ndef chain(poly, *operators):\n    for op in reversed(operators):\n        poly = apply_to(poly, op)\n    return poly\n\n\ndef check_creation():\n    # Unnormalized bosonic monomials. Each pair is checked separately,\n    # before any weighted sum, so this also tests non-diagonal kernels.\n    checked = 0\n    for m in product(range(5), repeat=3):\n        if sum(m) > 4:\n            continue\n        p = {m: 1}\n        for x, y in product(range(3), repeat=2):\n            c, a, b = create(x), remove(x), remove(y)\n            lhs = Counter(chain(interaction(chain(p, c)), b))\n            lhs.subtract(chain(interaction(p), b, c))\n            rhs = Counter(chain(p, c, c, a, b))\n            if x == y:\n                rhs.update({m: 2*m[x]})\n            assert {k: v for k, v in lhs.items() if v} == dict(+rhs)\n            checked += 1\n    print(\"Creation commutator on occupation vectors:\", checked)\n\n\ndef rotate(state, labels, step):\n    result = list(state)\n    for k, label in enumerate(labels):\n        result[label] = state[labels[(k + step) % len(labels)]]\n    return result\n\n\ndef check_paths():\n    # Labels in outer cells a, c, d, b, with two labels per cell.\n    paths = [(0, 3), (0, 1, 3), (0, 2, 3), (0, 1, 2, 3), (0, 2, 1, 3)]\n    def tuples(path):\n        return list(product(*[(2*i, 2*i+1) for i in path]))\n    checked = 0\n    for path, other in product(paths, repeat=2):\n        price = 7\n        total = Fraction()\n        for i, ip in product(tuples(path), tuples(other)):\n            if i[0] != ip[0] or i[-1] != 6:\n                continue\n            h = set(i).intersection(ip)\n            d = h | {i[i.index(x)-1] for x in h}\n            j = set(i)-d\n            ell = set(ip)-h\n            assert len(d) <= 2*len(h) and 6 in d\n            assert len(d)+len(j)+len(ell) == len(set(i).union(ip))\n            for s in (list(range(8)), [0, 0, 1, 2, 1, 2, 2, 0]):\n                o = rotate(s, ip, -1)\n                hat = rotate(o, i, 1)\n                rev = rotate(s, i, 1)\n                assert all(o[x] == s[x] and hat[x] == rev[x] for x in j)\n                assert all(s[x] == rev[x] for x in ell)\n                assert rotate(hat, i, -1) == o\n            total += Fraction(price**len(h), 2**(len(i)+len(ip)))\n            checked += 1\n        factor = 1 + Fraction(price-1, 2)\n        assert total == Fraction(price, 2) * factor**(len(set(path)&set(other))-1)/2\n    print(\"Endpoint assignments and shared-label cases:\", checked)\n    print(\"Cellwise sums with fixed last label:\", len(paths)**2)\n\n\nif __name__ == \"__main__\":\n    if not __debug__:\n        raise RuntimeError(\"Enable assertions\")\n    check_creation()\n    check_paths()`.replace(\"from itertools import permutations, product\",\"from itertools import product\"))\nawait eval(load('sh'))(\"cd problems/PC-90677; python3 -I -B check.py; date\")",
+      "returned_utc": "2026-12-23T17:44:19.653Z",
+      "output": "Creation commutator on occupation vectors: 315\nEndpoint assignments and shared-label cases: 676\nCellwise sums with fixed last label: 25\nWed Dec 23 18:44:19 CET 2026"
+    },
+    {
+      "time_utc": "2026-12-23T17:44:24.985Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2346",
+      "input": "await eval(load('issuecounts'))([90677])\nconst r=await tools.web__run({open:[{ref_id:'https://arxiv.org/abs/math-ph/0509060'},{ref_id:'https://arxiv.org/abs/1806.01241'},{ref_id:'https://arxiv.org/abs/cond-mat/0412034'}],response_length:\"short\"});text(r.split('\\n').filter(l=>l.includes(\"Title:\")||l.includes(\"Abstract:\")).map(l=>l.slice(0,164)))\ntext(new Date())",
+      "returned_utc": "2026-12-23T17:44:27.029Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:44:31.391Z",
+      "speaker": "main",
+      "event": "commentary",
+      "ref": "main.2347",
+      "text": "Die Prüfung hat eine stärkere Temperaturgrenze ergeben. Im Entwurf genügt \\(T \\leq cU\\) bei hinreichend kleiner Wechselwirkung \\(U/t\\). Die Konstante \\(c\\) ist positiv, ihr Zahlenwert ist noch unbestimmt. Zusätzlich habe ich die Operatorrechnung und die Vertauschung der Teilchenlabels an kleinen Beispielen exakt nachgerechnet."
+    },
+    {
+      "time_utc": "2026-12-23T17:44:52.797Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2348",
+      "input": "text(await tools.exec_command({cmd:`cd problems/PC-90677; set -eu; set -o pipefail; python3 -I -B check.py > results.txt; ${load(\"np\")} -I -B check.py | diff -u results.txt -; ls -a; shasum -a 256 *.md`}))\nawait eval(load('put'))('problems/PC-90677/README.md',String.raw`# Canonical condensation for weak lattice repulsion at unit filling\n\nProposed proof of both parts of [Physics Commons PC-90677](https://openrsi.foundation/openrsi-physics/#commons/p/PC-90677), [proposal #5289](https://github.com/OpenRSI-Foundation/physics-commons/issues/5289). This is a written research result for expert review.\n\nOn the periodic three-dimensional cubic lattice with $N=L^3$, use the Hamiltonian\n$$\n H=-t\\sum_{x\\sim y}^{\\rm ordered} a_x^\\dagger a_y\n     +\\frac U2\\sum_x n_x(n_x-1)\n$$\nwith no occupation cutoff. Put $b_0=L^{-3/2}\\sum_x a_x$. We obtain constants $u_*,c_T,c_*>0$ such that whenever $0<U/t\\le u_*$, for every sufficiently large $L$ depending on $U/t$,\n$$\n    \\frac1{L^3}\\langle b_0^\\dagger b_0\\rangle_{L,T}\n         \\ge c_* \\qquad (0\\le T\\le c_T U).\n$$\nHere $T$ is temperature in energy units and $T=0$ denotes the ground state. This gives the requested thermodynamic lower bounds in the canonical ensemble. The constants are qualitative. We do not locate the transition. Section 7 of the proof also covers fixed compact intervals of positive finite fillings with interval-dependent constants.\n\n## The issue at unit filling\n\nThe route construction of [OpenAI, September 2026](https://github.com/openai/math/blob/main/preprints/A-density-uniform-condensate-bound-for-dilute-Bose-gases-September-27-2026/paper.pdf) and the [lattice adaptation by Dave Goel, v5](https://github.com/david44hello/paper_bose-hubbard-condensation/blob/v5/paper/bose_hubbard_condensation_v5.pdf) give the method. Goel addresses low filling with repulsion bounded away from zero. At unit filling many paths start together or very close. Demanding isolation would remove too many candidates. We bound the action of contact with each path using weak repulsion and the time integrability of the three-dimensional lattice return probability. A multiplicity bound on eligible endpoints lets us control the aggregate cost. It is a selection rule inside the proof. The Gibbs measure itself includes all occupations.\n\n## Proof files\n\n1. [Main proof](proof.md). The path opening, interaction comparisons, label changes, selection probabilities and summation of the second moment. We use the geometric route lemmas 8.1, 8.2 and the list argument of Lemma 10.3 of the OpenAI preprint. The selection hypotheses in the latter are verified for every relevant cut replacement.\n2. [Local estimates](local.md). The energy scale, a heat-weighted particle insertion estimate, the upper and lower occupation tails and control of sites with large multiplicity.\n3. [Slab estimates](paths.md). Exponential control of large excursions, local tests and restoration of bridges. An added trajectory can cost a fixed factor. An added interaction pair costs only $1+O(U/t)$ in the comparison.\n\nRelevant background includes [Fernández, Fröhlich and Ueltschi](https://arxiv.org/abs/math-ph/0509060), [Aizenman et al.](https://arxiv.org/abs/cond-mat/0412034) and [Sankovich](https://arxiv.org/abs/1806.01241). We do not use a Gaussian domination claim, grand-canonical transfer, or monotonicity of the condensate fraction in the filling. The proof depends on the cited geometric results from recent preprint work. Independent review of the extension to unit filling remains important.\n\n## Reproduction\n\nThe problem uses expert review. Read all three proof files with the route lemmas. Run the supplementary standard-library checks with\n\n~~~sh\npython3 -I -B check.py | diff -u results.txt -\n~~~\n\nThe comparison should be silent. The [script](check.py) checks the interaction commutator in a polynomial representation of bosons, endpoint identities including coincident starts and the common-cell label sums. The [results](results.txt) concern finite algebraic identities. They are separate from the proof of volume-uniform bounds.\n\n[Research log](log.md) · [Licenses](LICENSE.md)\n\n[redacted] initiated the project and authorized autonomous research. OpenAI Codex (GPT-6) and collaborating Codex agents selected the problem, derived the estimates, reviewed the literature, checked the arguments and prepared the materials. No independent human verification is claimed.`)\ntext(new Date())",
+      "returned_utc": "2026-12-23T17:44:52.945Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:45:17.762Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2349",
+      "input": "await eval(load('put'))('problems/PC-90677/log.md',String.raw`# PC-90677 research log\n\n23 December 2026, Vienna time\n\n- 18:34–18:36. Reviewed the participation instructions, catalogue, [proposal #5289](https://github.com/OpenRSI-Foundation/physics-commons/issues/5289), earlier condensation claims and the [v5 lattice proof](https://github.com/david44hello/paper_bose-hubbard-condensation/tree/v5). Selected unit filling because it separates two regimes of the canonical comparison. The low-filling constants depend on a lower bound for the repulsion. At fixed density the required limit takes the repulsion to zero. A direct rescaling of the conclusion does not suffice.\n- 18:36–18:39. Read the skeleton, detour and list arguments of the [continuum comparison](https://github.com/openai/math/blob/main/preprints/A-density-uniform-condensate-bound-for-dilute-Bose-gases-September-27-2026/paper.pdf) alongside the lattice second moment. Considered restricting the changes to sparse labels. Instead, bound the integrated contact cost of a new path against a single fixed trajectory even if their endpoints coincide. For many trajectories an average over eligible anchors is needed. A Gibbs tilt of the excess above a site threshold supplies that control and preserves the exact model.\n- 18:39–18:41. Derived the closed excursion estimate by one marked color per bin and cell. Checked the trace power, fixed cut cost, small pair cost and score stability against every replacement. The first free-energy insertion argument used a distinguished plane wave and a temperature bound with a logarithmic loss. A second Codex agent derived an improved heat-weighted creation estimate by spectral Jensen, with an explicit commutator bound and a uniform temperature of order the interaction. Incorporated this estimate and repeated the energy and path proofs.\n- 18:41–18:44. Wrote the integrated comparison, checked the orientation of the three changed start tuples, the exceptional labels and the cancellation of the two normalized groups. Restricted the far equality assertion to the eligibility and choice information actually preserved, since scores of already ineligible long paths need not agree. Checked the change of particle-number constants in the compact filling interval corollary. Tested exact commutators and changes of variables with repeated starting sites.\n- Final review. Rechecked the canonical model, scales, free-energy inequalities, support and entropy at insertion, all seven defect mechanisms, heat and cut bounds, conditional comparisons on fixed trajectory data, far-choice factors, label sums, reverse trace orientation, component moments, temperature range and ground-state limit. The second reviewer independently examined the energy, slab and cross comparison arguments. Repeated the full review after the changes, and reproduced the exact outputs on two Python interpreters. No unresolved issue found internally. The geometric inputs and the full proof require external expert review. No numerical threshold is asserted.`)\nawait eval(load('issuecounts'))([90677])\ntext(new Date())",
+      "returned_utc": "2026-12-23T17:45:18.621Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:47:36.271Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1265",
+      "input": "await eval(load(\"bhcmd\"))(\"cat problems/PC-90677/proof.md\")",
+      "returned_utc": "2026-12-23T17:47:36.314Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:47:38.896Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1266",
+      "input": "await eval(load(\"bhcmd\"))(\"cat problems/PC-90677/local.md; cat problems/PC-90677/paths.md\")",
+      "returned_utc": "2026-12-23T17:47:38.924Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:48:09.743Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1270",
+      "input": "text(load(\"bhappend\"));text(load(\"bhwrite\"))",
+      "returned_utc": "2026-12-23T17:48:09.773Z",
+      "output": "[long or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:48:43.306Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1271",
+      "input": "await eval(load(\"bhappend\"))(\"dilute.md\",String.raw`\n## 4. A single deletion count on all scales\n\nUse the following auxiliary estimate for a snapshot of particle positions. For a union $B$ of grid cells and for each dyadic integer $1\\le r\\le s$ partition the whole torus into boxes of side lengths between $r$ and $2r$, using singletons for $r=1$. Fix $A\\ge4$. For each box $Q$ in the partition require the count of retained labels anchored in $B\\cap Q$ to be at most\n$$\n          |Q| M_r,\\qquad M_r=A(r^{-5/2}+\\rho s/r).\n$$\nLet $D_B$ be the **minimum total number of labels removed from $B$** to enforce all these constraints simultaneously. This is a symmetric function of the snapshot. A single jump changes $D_B$ by at most one. Indeed on moving one label one may discard it if necessary and leave all other choices fixed, and the same reasoning works for the reverse move. Only jumps touching $B$ can change it.\n\nFor fixed $\\eta>0$ and sufficiently large $A$,\n$$\n \\mathbb P(D_B>\\eta\\rho |B|)\\le\\exp(-c_\\eta\\sqrt w\\,\\rho |B|).    \\tag{D5}\n$$\nTo prove this take $G=\\lambda D_B$, $0\\le\\lambda\\le\\sqrt w$ in the tilt estimate. Enlarge $B$ by a fixed number of grid cells in every direction to $B^+$ covering every $Q$ meeting $B$ at every scale. The local lower bound of §3 for $B^+$ also holds retaining on its right an additional fixed positive fraction of the restricted Neumann kinetic and interaction energy $H_{B^+}$, since the first color equals the original on this region, including both endpoints of every internal kinetic edge. This follows by reserving one more fixed fraction in the splitting proving that lower bound. Combining with the tilt estimate as in §3 gives\n$$\n                  \\langle H_{B^+}\\rangle_g\\le Cw\\rho|B|.\n$$\nHere the jump bound contributes at most $Cw\\mathbb E_g n_{B^+}$ and the entropy term at most $2\\tau\\lambda\\mathbb E_g n_B$, both absorbed by choosing the number term in the local lower bound sufficiently large.\n\nAt any fixed $r$, (D1) on disjoint $Q$ gives\n$$\n          \\mathbb E_g \\sum_{Q:Q\\cap B\\ne\\emptyset}\n                 n_Q(n_Q-1)/|Q|\\le C\\rho^2 |B|.\n$$\nThe singleton case is immediate and bounded small boxes use the same pair estimate with changed constants. Removing **all** labels in $B$ lying in any box with $n_Q>|Q|M_r$ is a feasible deletion. In each such box $n_Q\\le 2n_Q(n_Q-1)/(|Q|M_r)$ since $|Q|M_r\\ge4$. As a result\n$$\n        \\mathbb E_g D_B\\le C\\rho^2 |B|\\sum_r M_r^{-1}\n           \\le C A^{-1}\\rho |B|,\n$$\nusing $\\sum_r r/s\\le2$. Integrate the derivative of the logarithmic moment and apply exponential Markov at $\\lambda=\\sqrt w$. This proves (D5) for one tilt, with no union factor growing with the number of scales.\n\nApply this estimate separately to start and end anchors in grid-cell covers of the $(D+2)s$ enlargement of the specified cells. The cover has volume at most $C_D s^3 b$. Choose $\\eta$ so small that each deletion count costs at most $\\eta_0 mb/2$ labels outside an event of weight at most $\\exp(-c\\sqrt w\\,mb)$, with $\\eta_0$ as in [paths §3](paths.md#3-scores-and-selection). This deletion is only an auxiliary estimate in the probability proof. **No eligibility rule depends on an optimal subset.**\n\nFor any retained anchor set $\\mathcal A$, any point $y$ and $0\\le t\\le\\delta/2$, choose $r$ dyadic comparable to $\\sqrt{1+t}$, rounding down. Then\n$$\n        \\sum_{a\\in\\mathcal A} k_t(y-a)\n            \\le C M_r\n            \\le CA\\big((1+t)^{-5/4}+\\rho s (1+t)^{-1/2}\\big).\n$$\nHere anchors are counted with multiplicity. Indeed splitting the kernel at half-time and using the heat and excursion estimates gives $k_t(y-a)\\le C r^{-3}e^{-c d(y,a)/r}$. Group the anchors by boxes of this scale and use the minimum count constraints and a summable exponential. Thus the sum of scores over retained anchors is at most\n$$\n CuA\\int_0^{\\delta/2}\n \\big((1+t)^{-5/4}+\\rho s(1+t)^{-1/2}\\big)n_{B'}(t)\\,dt\n$$\nwith a fixed enlargement $B'$ of volume at most $C_D s^3 b$ as in [paths §3](paths.md#3-scores-and-selection), including the score radius. The weight including $u$ integrates to at most $C(u+w s^2)\\le C_K$. Normalize it to a probability measure and apply Jensen, stationarity and the new (4) as for the uniform time average. Choosing $H$ large now bounds the probability of at least $\\eta_0 mb$ score failures among **all** the original short labels ending in the specified cells by $C\\exp(-c\\sqrt w\\,mb)$, including the deletion probability. The reverse estimate is identical. Since $\\sqrt w\\,m\\ge K^3/u$, the category argument still gives (8) with $q_{\\rm cl}\\to0$ uniformly. The dummy score has mean at most $w\\delta/2$. Per-trajectory costs are still $Cu$ by integrability of the heat bound, so the restoration and locality proofs require no other change.\n\n## 5. Final comparison\n\nIn the second moment calculation $m_a=N|a|/V\\asymp m$ and $m_a m^{-2}|b|/V\\le C/N$. The two squared norms for (15) in [the main proof](proof.md) are bounded by $C m^2Z_N/\\rho$ and $C m^2 Z_N\\mathbb P_{\\rm cl}(E)^{1/2}/\\rho$, respectively. Indeed $|a|,|b|\\asymp m/\\rho$, and the new (4) supplies the cell second moment. Since $m^2/(\\rho NV)=M^{-2}$, (15) and the remaining summation apply with uniform constants. This proves the claimed extension.\n`)",
+      "returned_utc": "2026-12-23T17:48:43.349Z",
+      "output": "[no text returned]"
+    },
+    {
+      "time_utc": "2026-12-23T17:50:10.968Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2378",
+      "input": "await eval(load('sh'))(`sed -n '56,85p' /work/boh90677/dilute.md; date`)",
+      "returned_utc": "2026-12-23T17:50:11.008Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:53:50.027Z",
+      "speaker": "magnetic",
+      "event": "commentary",
+      "ref": "magnetic.1050",
+      "text": "Ich prüfe den Nachtrag zu PC-90677 zusammen mit dem bisherigen Beweis. Besonders achte ich darauf, welche Abschätzungen beim Grenzübergang zu kleiner Dichte gleichmäßig gelten."
+    },
+    {
+      "time_utc": "2026-12-23T17:53:51.970Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1051",
+      "input": "text((await tools.exec_command({cmd:\"ls -la /work/boh90677; ls -la problems/PC-90677; wc -l problems/PC-90677/*.md /work/boh90677/dilute.md; cat /work/boh90677/dilute.md\",max_output_tokens:6500})).output)",
+      "returned_utc": "2026-12-23T17:53:52.029Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:53:54.971Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1052",
+      "input": "store('p77',`async (cmd,n=6500)=>text((await tools.exec_command({cmd:\"cd problems/PC-90677; \"+cmd,max_output_tokens:n})).output)`)\nawait eval(load('p77'))(\"cat README.md log.md proof.md\",8500)",
+      "returned_utc": "2026-12-23T17:53:55.006Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:53:56.933Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1053",
+      "input": "await eval(load('p77'))(\"cat local.md paths.md\",8800)",
+      "returned_utc": "2026-12-23T17:53:56.972Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:54:13.013Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1058",
+      "input": "await eval(load('newcat'))(\"print(ps[90677])\",3000)\nawait eval(load('p77'))(\"shasum -a 256 *.md check.py /work/boh90677/dilute.md; cat check.py results.txt; python3 -I -B check.py | diff -u results.txt -\")",
+      "returned_utc": "2026-12-23T17:54:13.190Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:54:14.045Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2392",
+      "input": "text([load(\"g5\")?.length,load('gl')?.slice(0,350)]);await eval(load(\"s\"))(\"ls | grep -Ei 'panis|dense|g[o5]|boh|bose'; ls /work/boh90677\")",
+      "returned_utc": "2026-12-23T17:54:14.087Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:54:15.805Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1301",
+      "input": "text(load(\"boh\")?.length);text(load(\"bhsec\"));text(load(\"bhroot\"))",
+      "returned_utc": "2026-12-23T17:54:15.842Z",
+      "output": "102329\n(i,j)=>text(load('boh').split('\\n').slice(i-1,j).join('\\n'))\n/work/boh90677"
+    },
+    {
+      "time_utc": "2026-12-23T17:54:16.350Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2393",
+      "input": "text(await tools.exec_command({cmd:`cat > \"${load('spec')}/goel-v5.tex\" <<'EOFSRC'\n${load(\"g5\")}\nEOFSRC`}))",
+      "returned_utc": "2026-12-23T17:54:16.410Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:54:20.462Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1302",
+      "input": "let s=load(\"boh\");for(let i=0;i<s.length;i+=32000){let r=await tools.exec_command({cmd:`printf '%s' '${s.slice(i,i+32000).replaceAll(\"'\",\"'\\\\''\")}' ${i===0?\">\":\">>\"} /work/boh90677/goel-v5.tex`});if(r.exit_code)text(r)};text(await tools.exec_command({cmd:\"wc -l /work/boh90677/goel-v5.tex; head -c 100 /work/boh90677/goel-v5.tex\"}))",
+      "returned_utc": "2026-12-23T17:54:20.582Z",
+      "output": "[long or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:54:50.417Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1060",
+      "input": "store('d77','/work/physics-special')\nstore('o77',`async (cmd,n=6500)=>text((await tools.exec_command({cmd,workdir:load('d77'),max_output_tokens:n})).output)`)\nawait eval(load('o77'))(\"wc -l goel-v5.tex oai-dense.txt; grep -nE 'section|Theorem A|rho.*log|Lemma 8|Lemma 10' goel-v5.tex | head -90; grep -nE 'Lemma 8\\\\.|Lemma 10\\\\.|Theorem 8\\\\.|Theorem 10\\\\.' oai-dense.txt | head -35\",2800)",
+      "returned_utc": "2026-12-23T17:54:50.466Z",
+      "output": "[long or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:54:53.104Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1061",
+      "input": "await eval(load('o77'))(\"sed -n '1050,1280p;1570,1810p' oai-dense.txt\",8500)",
+      "returned_utc": "2026-12-23T17:54:53.141Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:54:56.723Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1062",
+      "input": "await eval(load('o77'))(\"sed -n '119,158p;208,260p;497,648p;1248,1359p' goel-v5.tex\",7000)",
+      "returned_utc": "2026-12-23T17:54:56.755Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:55:02.788Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2402",
+      "input": "let r=await eval(load('ghtext'))('arhancanli/physics-papers','main','bose-hubbard-transition/README.md','canli77');text(r.slice(0,2000))\nawait eval(load('sh'))(\"cd problems/PC-90677 && ls; cat README.md; cat /work/boh90677/dilute.md\",4100)",
+      "returned_utc": "2026-12-23T17:55:03.491Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:55:11.201Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2404",
+      "input": "text(load(\"canli77\").slice(2000,4500))\nlet src=await eval(load('ghtext'))('arhancanli/physics-papers','main','bose-hubbard-transition/bose-hubbard-transition.tex','canli_tex77');text(src.length);text(src.split('\\n').filter(l=>l.toLowerCase().includes(\"canonical\")).slice(0,12))\nawait eval(load('sh'))(\"cd problems/PC-90677 && wc -l *md; cat log.md; sed -n '46,67p' /work/boh90677/dilute.md\")",
+      "returned_utc": "2026-12-23T17:55:11.694Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:55:30.583Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2409",
+      "input": "await eval(load('sh'))(\"cd problems/PC-90677 && cat local.md\",3100)",
+      "returned_utc": "2026-12-23T17:55:30.626Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:55:33.859Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2410",
+      "input": "await eval(load('sh'))(\"cd problems/PC-90677 && cat proof.md\",4150)",
+      "returned_utc": "2026-12-23T17:55:33.899Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:55:36.869Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2411",
+      "input": "await eval(load('sh'))(\"cd problems/PC-90677 && sed -n '1,25p;55,120p' paths.md && sed -n '80,111p' proof.md\",3250)",
+      "returned_utc": "2026-12-23T17:55:36.918Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:55:48.133Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2414",
+      "input": "await eval(load('sh'))(\"cat problems/PC-90677/check.py; ls -l /work/boh90677/\")",
+      "returned_utc": "2026-12-23T17:55:48.175Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:56:06.097Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2415",
+      "input": "text(await tools.exec_command({cmd:`set -eu\ncd problems/PC-90677\ntest ! -e dilute.md\ncp /work/boh90677/dilute.md .\npython3 - <<'PY'\nfrom pathlib import Path\np=Path(\"dilute.md\")\ns=p.read_text().replace(\"The statement concerns the fraction of occupied particles, not their density in the constant mode.\", \"The bound concerns the fraction of particles occupying the constant mode. Its density has the lower bound $c_*\\\\\\\\rho$.\").replace(\"Use these definitions throughout and keep $K$ large and fixed.\", \"Use these definitions throughout and keep $K$ large and fixed. In the marked-particle comparison of [paths §2](paths.md#2-paying-for-the-marks), rename the auxiliary mark loss $C\\\\\\\\Sigma/\\\\\\\\delta$ to $w_{\\\\\\\\rm mark}$ to distinguish it from $w=u\\\\\\\\rho$.\").replace(\"The marked gap pays the increment $C_Fw$ since\", \"Take $D$ sufficiently large. Half the marked gap pays $w_{\\\\\\\\rm mark}+C_Fw$ since\").replace(\"Then all comparison constants in (D4) are absolute.\",\"Then all comparison constants in (D4) are independent of $K$.\")\np.write_text(s)\np=Path(\"proof.md\")\ns=p.read_text().replace(\"This extension supplies no uniform estimate as the filling tends to zero or infinity.\",\"The [separate extension to low density](dilute.md) gives a uniform result down to arbitrarily small filling with a different choice of length and temperature scales. The high-density limit remains open here.\")\np.write_text(s)\np=Path(\"README.md\")\ns=p.read_text().replace(\"## The issue at unit filling\",r\"\"\"The [extension to small filling](dilute.md) gives a positive lower bound on the **fraction** $\\\\\\\\langle b_0^\\\\\\\\dagger b_0\\\\\\\\rangle/N$ for every $0<\\\\\\\\rho=N/L^3\\\\\\\\le\\\\\\\\rho_+$, $0<U/t\\\\\\\\le u_*$ and $0\\\\\\\\le T\\\\\\\\le c_T U\\\\\\\\rho$, provided $L\\\\\\\\sqrt{U\\\\\\\\rho/t}$ is sufficiently large. All four constants can depend on the fixed finite upper density $\\\\\\\\rho_+$. At fixed weak repulsion the allowed temperatures now scale linearly with the density. A single deletion count controls excess occupancy on many scales without a separate probability cost at each scale.\n\n## The issue at unit filling\n\nThe catalogue credits [Arhan Canli's manuscript](https://github.com/arhancanli/physics-papers/tree/main/bose-hubbard-transition) with a ground-state result in an explicit interaction range and a grand-canonical positive-temperature result. The latter uses a prescribed **mean** particle number. Our main target is positive temperature at exactly $N=L^3$. Our argument also gives a ground-state limit, with no claim of priority for that part.\"\"\").replace(\"Relevant background includes\",\"4. [Uniform extension](dilute.md). The energy scale, insertion and path bounds for fillings approaching zero, using an auxiliary heat trace and simultaneous control of anchor counts.\\\\n\\\\nRelevant background includes\").replace(\"Read all three proof files\",\"Read all four proof files\").replace(\"the common-cell label sums.\",\"the common-cell label sums and a small overlapping-box example of the deletion rule.\")\np.write_text(s)\nPY`}))",
+      "returned_utc": "2026-12-23T17:56:06.159Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:56:15.689Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1067",
+      "input": "let x=await tools.mcp__codex_apps__github_fetch_file({repository_full_name:'arhancanli/physics-papers',path:'bose-hubbard-transition/README.md'});text(x.structuredContent?.content.slice(0,5000)||x.content[0]?.text)\nlet y=await tools.mcp__codex_apps__github_fetch_file({repository_full_name:'QingyunQian/OpenProblemHunter',path:'problems/PC-090677-result/proof.md',ref:'b2d0533c8625757e29c5bc584f315b12e7849f08'});text(y.structuredContent?.content.slice(0,1800))",
+      "returned_utc": "2026-12-23T17:56:16.591Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:56:19.443Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2416",
+      "input": "text(await tools.apply_patch(`*** Begin Patch\n*** Update File: problems/PC-90677/check.py\n@@\n-\"\"\"Small exact checks for local.md (1) and proof.md Sections 4-6.\"\"\"\n+\"\"\"Finite checks for local (1), the opening proof and dilute Section 4.\"\"\"\n from collections import Counter\n+from functools import lru_cache\n@@\n-if __name__ == \"__main__\":\n+def check_deletion():\n+    # A toy snapshot on a five-site ring. Site 4 lies outside the test set.\n+    # The crossing boxes test a simultaneous choice across partitions.\n+    boxes = [((i,), 4) for i in range(4)]\n+    boxes += [((0, 1), 5), ((2, 3), 5), ((1, 2, 3), 6)]\n+\n+    @lru_cache(None)\n+    def deleted(counts):\n+        ranges = [range(n + 1) for n in counts[:4]]\n+        kept = max(sum(y) for y in product(*ranges)\n+                   if all(sum(y[i] for i in q) <= cap for q, cap in boxes))\n+        return sum(counts[:4]) - kept\n+\n+    checked = 0\n+    for first in product(range(10), repeat=4):\n+        if sum(first) > 9:\n+            continue\n+        x = first + (9 - sum(first),)\n+        cost = deleted(x)\n+        overfull = set()\n+        bound = Fraction()\n+        for q, cap in boxes:\n+            n = sum(x[i] for i in q)\n+            if n > cap:\n+                overfull.update(q)\n+                bound += Fraction(2*n*(n-1), cap)\n+        assert cost <= sum(x[i] for i in overfull) <= bound\n+        for i, n in enumerate(x):\n+            if n:\n+                for step in (1, -1):\n+                    y = list(x)\n+                    y[i] -= 1\n+                    y[(i+step) % len(y)] += 1\n+                    assert abs(deleted(tuple(y)) - cost) <= 1\n+                    checked += 1\n+    print(\"Single moves for simultaneous occupancy constraints:\", checked)\n+\n+\n+if __name__ == \"__main__\":\n@@\n     check_paths()\n+    check_deletion()\n*** End Patch`))\nawait eval(load('sh'))(\"cd problems/PC-90677; python3 -I -B check.py | tee results.txt; grep -nE 'w_|constant mode|uniform result' dilute.md proof.md; head -23 README.md\",970)",
+      "returned_utc": "2026-12-23T17:56:19.591Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:56:20.628Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1068",
+      "input": "let x=await tools.mcp__codex_apps__github_fetch_file({repository_full_name:'arhancanli/physics-papers',path:'bose-hubbard-transition/bose-hubbard-transition.tex'});let s=x.structuredContent.content;store('canli77',s);text(s.split('\\n').filter(l=>/grand.canoni|fixed number|canoni|positive temperature|Zhang/.test(l)).slice(0,40))",
+      "returned_utc": "2026-12-23T17:56:21.048Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:56:24.513Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2417",
+      "input": "await eval(load('readBody'))(5676);text(load(\"o5676\")?.slice(0,1600));await eval(load(\"issuecounts\"))([90677])",
+      "returned_utc": "2026-12-23T17:56:25.066Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:56:31.613Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2418",
+      "input": "text(Object.keys(load('o5676')));await eval(load(\"issuecounts\"))([90677])\nawait eval(load(\"sh\"))(String.raw`cd problems/PC-90677\npython3 - <<'PY'\nfrom pathlib import Path\np=Path(\"README.md\")\ns=p.read_text().replace('\\\\\\\\','\\\\')\ns=s.replace('The route construction of',r'''[Qingyun Qian, #5676](https://github.com/OpenRSI-Foundation/physics-commons/issues/5676), posted after the first version here, gives a quantitative depletion bound in a joint limit where $U/t$ decreases as the box grows, and a free-energy expansion. Our lower bound remains positive as $L\\to\\infty$ at fixed small $U/t$. We do not obtain Qian's depletion rate or expansion.\n\nThe route construction of''').replace('the comparison.\\n\\n4.', 'the comparison.\\n4.').replace('in the comparison.\\n\\n4.', 'in the comparison.\\n4.')\np.write_text(s)\nPY\ngrep -nE 'extension|Qian' README.md; date`)",
+      "returned_utc": "2026-12-23T17:56:32.410Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:56:41.451Z",
+      "speaker": "magnetic",
+      "event": "commentary",
+      "ref": "magnetic.1071",
+      "text": "Die Abschätzungen zur kleinen Dichte halten im ersten Durchgang. Ich prüfe jetzt die zusammengeführte Fassung mit den neuen Sprungtests und der Abgrenzung zu den Arbeiten von Canli und Qian."
+    },
+    {
+      "time_utc": "2026-12-23T17:56:42.576Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1072",
+      "input": "await eval(load('p77'))(\"ls -la; shasum -a 256 *.md *.py *.txt; cat README.md log.md; diff -u /work/boh90677/dilute.md dilute.md; cat check*.py results*.txt\",6100)",
+      "returned_utc": "2026-12-23T17:56:42.636Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:56:47.930Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1073",
+      "input": "await eval(load('p77'))(\"ls -la /work/physics-special/pc90677; diff -u /work/physics-special/pc90677/proof.md proof.md; python3 -I -B check.py | diff -u results.txt -; /work/physics-special/review-venv/bin/python -I -B check.py | diff -u results.txt -; grep -nE 'dilut|q_0|\\\\(15\\\\)|\\\\(14\\\\)|\\\\(9\\\\)' proof.md\")",
+      "returned_utc": "2026-12-23T17:56:48.095Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:56:57.494Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1074",
+      "input": "await eval(load('p77'))(\"tail -7 log.md; shasum -a 256 *.md *.py *.txt; git -C /work/physics-special/pc90677 log -1 --format=%ct\")",
+      "returned_utc": "2026-12-23T17:56:57.559Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:57:06.740Z",
+      "speaker": "magnetic",
+      "event": "final_answer",
+      "ref": "magnetic.1076",
+      "text": "PC-90677 einschließlich der Erweiterung auf kleine Dichten vollständig geprüft. Keine mathematische Lücke gefunden. Beide Python-Versionen reproduzieren alle Ergebnisse einschließlich 4.950 Sprungtests. Die Ergänzung im Arbeitsprotokoll steht noch aus."
+    },
+    {
+      "time_utc": "2026-12-23T17:57:16.735Z",
+      "speaker": "rods",
+      "event": "exec",
+      "ref": "rods.1320",
+      "input": "text(await tools.exec_command({cmd:\"shasum -a 256 /work/boh90677/dilute.md; grep -n 'marked\\\\|minimum count' /work/boh90677/dilute.md\"}))",
+      "returned_utc": "2026-12-23T17:57:16.791Z",
+      "output": "[long or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:57:52.127Z",
+      "speaker": "magnetic",
+      "event": "commentary",
+      "ref": "magnetic.1077",
+      "text": "Ich prüfe, ob die kleine Dichte auch bei stärkerer, aber endlich begrenzter Abstoßung genügt. Dabei rechne ich die Kosten der gemeinsamen Besetzungstests und der Endpunktabstände nach."
+    },
+    {
+      "time_utc": "2026-12-23T17:57:52.979Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1078",
+      "input": "await eval(load('p77'))(\"cat dilute.md; cat paths.md | head -80; cat local.md | head -67\",7300)\ntext(await tools.clock__curr_time({}))",
+      "returned_utc": "2026-12-23T17:57:53.028Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:57:57.067Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2424",
+      "input": "text(load(\"g5\").split('\\n').filter(l=>l.includes(\"fixed\")&&l.includes(\"temperature\")).map(l=>l.slice(0,200)).slice(0,6));await eval(load('sh'))(\"sed -n '84,95p' problems/PC-90677/paths.md; date\")",
+      "returned_utc": "2026-12-23T17:57:57.129Z",
+      "output": "[long or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:58:03.079Z",
+      "speaker": "main",
+      "event": "commentary",
+      "ref": "main.2425",
+      "text": "Die Erweiterung auf geringe Dichten hat die erste Gegenprüfung bestanden. Ein zusätzlicher Test hat 4.950 einzelne Teilchenbewegungen geprüft. Ich halte die Veröffentlichung noch zurück, weil derselbe Ansatz auch bei stärkerer Abstoßung funktionieren könnte. Dafür muss ich zeigen, dass sich die Fehler vieler einzelner Pfadvergleiche ausreichend begrenzen lassen."
+    },
+    {
+      "time_utc": "2026-12-23T17:58:07.827Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2426",
+      "input": "text(load(\"g5\").split('\\n').map((l,i)=>[i,l]).filter(([i,l])=>l.match(/\\\\(section|subsection|paragraph|begin\\{lemma\\}|begin\\{theorem\\})/)).map(([i,l])=>[i,l.slice(0,100)]).slice(0,75))",
+      "returned_utc": "2026-12-23T17:58:07.850Z",
+      "output": "[long or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:58:24.361Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2427",
+      "input": "eval(load('gl'))([215,233],[265,310])",
+      "returned_utc": "2026-12-23T17:58:24.386Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:58:47.584Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2429",
+      "input": "text(load(\"g5\").split('\\n').map((l,i)=>[i,l]).filter(([i,l])=>i>185&&i<1467&&/\\\\log|\\\\ln|temperature|β|T\\/|\\\\beta[ ><]|[ $]T[[(=\\\\]|o\\(\\\\rho/.test(l)).map(([i,l])=>i+\" \"+l).join(\"\\n\"))",
+      "returned_utc": "2026-12-23T17:58:47.597Z",
+      "output": "[long or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:58:48.914Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1082",
+      "input": "let r=await tools.exec_command({cmd:\"mktemp -d /work/finite77\"});store('d77a',r.output.trim());store('put77',load('put71').replace(\"load('d71')\",\"load('d77a')\"));store('c77',load('c71').replace(\"load('d71')\",\"load('d77a')\"));text(load('d77a'))",
+      "returned_utc": "2026-12-23T17:58:48.957Z",
+      "output": "/work/finite77"
+    },
+    {
+      "time_utc": "2026-12-23T17:58:51.369Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2430",
+      "input": "eval(load('gl'))([185,214],[310,357],[393,470],[493,555],[658,680],[697,731])",
+      "returned_utc": "2026-12-23T17:58:51.393Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:58:54.933Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1083",
+      "input": "await eval(load('o77'))(\"sed -n '260,336p;634,727p;887,965p;1370,1408p' goel-v5.tex\",4400)",
+      "returned_utc": "2026-12-23T17:58:54.970Z",
+      "output": "[long or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:58:59.374Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2431",
+      "input": "eval(load(\"gl\"))([570,640],[1358,1401]);text(await tools.clock__curr_time({}))",
+      "returned_utc": "2026-12-23T17:58:59.401Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:59:03.903Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2432",
+      "input": "text((await tools.web__run({search_query:[{q:\"Dave Goel Bose Hubbard condensation dilute gas arXiv lattice v5 temperature ratio 2612.04104v2\"}],response_length:\"short\"})).slice(0,1250));let r=await eval(load('ghtext'))('david44hello/paper_bose-hubbard-condensation','main','README.md','g6read');text(r.slice(0,1300))",
+      "returned_utc": "2026-12-23T17:59:06.299Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T17:59:49.287Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1084",
+      "input": "await eval(load('put77'))('bounded.md',String.raw`# Arbitrary bounded finite repulsions at low filling\n\nFix $0<A<\\infty$. With constants depending only on $A$, the fraction in the constant mode is bounded below by a positive constant for\n$$\n 0<u\\le A,\\qquad 0<\\rho=N/V\\le\\rho_*(A),\\qquad\n 0\\le\\tau\\le c_A u\\rho,\\qquad L\\sqrt{u\\rho}\\ge C_A .\n$$\nWe use [the dilute comparison](dilute.md) with $w=u\\rho$, $s=L/\\lfloor L\\sqrt w/K\\rfloor$, $\\delta=s^2$ and $m=\\rho s^3$. All small-density limits below are uniform in the indicated range of $u$. In particular $m\\ge K^3 u^{-3/2}\\rho^{-1/2}$.\n\n## 1. Energy and marks\n\nIn (D1) charge the pairs with $\\min(1,u)\\ge u/\\max(1,A)$. The same bound with this change works for all rectangular boxes of bounded aspect ratio, including boxes of bounded size by the finite-box argument. In (D2)–(D4) the small quantities used are $s^{-3}/\\rho$ and $w^{3/2}/\\rho$, both $O_A(\\sqrt\\rho)$, including on the auxiliary grid with $K=1$. The trial product, the factorial moment estimate and the non-diagonal interaction bound remain valid. The diagonal commutator costs $O(u w^{3/2} i)=O_A(w i)$. Thus (D3), the local bound of [dilute §3](dilute.md#3-position-and-path-tests) and the upper and lower count estimates (4), (6) at the new $m$ hold with $A$-dependent constants. For the lower tail first choose a small insertion fraction, then $K$ large and $c_A$ small. The marked-path estimate (7) with the Neumann addition still holds because $w\\delta\\le4K^2$, $\\beta\\ge2\\delta$ at positive temperature and $m\\ge1$. Choose $D$ and $\\varepsilon$ as in the main proof.\n\n## 2. Simultaneous control of crowding and nonisolation\n\nPut $a=\\lceil\\rho^{-1/4}\\rceil$. Require a selected label at either anchor to have no other label within sup distance $a$ there. This replaces both multiplicity tests. For a union $B$ of grid cells let $I_B$ count nonisolated labels in $B$, including neighbors outside $B$ in the isolation test. Let $D_B$ be the minimum deletion count in [dilute §4](dilute.md#4-a-single-deletion-count-on-all-scales) with\n$$\n M_r=P(r^{-5/2}+\\rho s/r)\n$$\nand dyadic $1\\le r\\le s$. Given $\\eta>0$, choose $P\\ge 8$ sufficiently large. Then for $\\lambda_*=\\sqrt u\\,\\rho^{1/4}$,\n$$\n \\mathbb P(D_B+I_B>\\eta\\rho|B|)\n      \\le \\exp(-c_\\eta\\lambda_*\\rho|B|),\\qquad\n \\lambda_* m\\ge K^3/(u\\rho^{1/4}).                               \\tag{B1}\n$$\n\nTo prove this, sum only over boxes $Q$ meeting $B$ in each scale partition. Take a cutoff $\\phi_Q$ equal to one on $Q$, tapering linearly to zero at distance $r$ in sup norm. Define\n$$\n F_r=\\sum_Q(n_{\\phi_Q}-|Q|M_r/2)_+ .\n$$\nAdd one more partition at scale $a$ with sides between $a$ and $2a$. For it take cutoffs equal to one to distance $a$ from $Q$, tapering to zero at $2a$, and put $F_{\\rm iso}=\\sum_Q(n_{\\phi_Q}-1)_+$. With $F=F_{\\rm iso}+\\sum_r F_r$, we have $D_B+I_B\\le2F$. For the deletion bound discard every anchor in $B$ lying in a box with count above $|Q|M_r$. For isolation, if a box contains any nonisolated label then at least two labels are in its enlarged plateau.\n\nUse the Gibbs tilt [local (3)](local.md#3-tilt-and-upper-tails) with $G=\\lambda F$, $0\\le\\lambda\\le\\lambda_*$. Write $\\|\\nabla F\\|_g^2$ for the tilted expectation of the sum of squared single-jump differences. Let $H_+$ be the restricted Neumann kinetic and interaction energy in a fixed cell enlargement $B^+$ covering all boxes expanded by three times their scale. We have $|B^+|\\le C|B|$ since $a=o(s)$. For every scale,\n$$\n \\mathbb E_g F_r\\le\\frac{C_A}{u M_r}\\langle H_+\\rangle_g,\\qquad\n \\|\\nabla F_r\\|_g^2\\le\\frac{C_A}{u r^2 M_r}\\langle H_+\\rangle_g .    \\tag{B2}\n$$\nIndeed, the expanded boxes have bounded overlap in that partition. If a summand is positive or changes on a jump then its expanded box already contains at least $|Q|M_r/2$ labels before that jump, since it includes the origin of any jump entering the support. Its count $n$ therefore obeys $n\\le C n(n-1)/(|Q|M_r)$. The summand is at most $n$, at most $6n$ directed jumps can change it, and each jump changes it by at most $1/r$. Sum using bounded overlap for each jump and (D1) on the expanded boxes, whose internal edges and sites also have bounded overlap. The isolation partition has the same argument with at least two labels in the expanded box, giving the respective coefficients $C_A a^3/u$ and $C_A a/u$.\n\nFor $z=\\rho s$, we have $r^2M_r=P(r^{-1/2}+zr)\\ge 3Pz^{1/3}/2^{2/3}$. Splitting the dyadic series at $z^{-2/3}$ gives\n$$\n \\sum_r(r^2M_r)^{-1/2}\\le C P^{-1/2}z^{-1/6},\\qquad\n \\sum_r M_r^{-1}\\le 2/(P\\rho).\n$$\nThe triangle inequality for the jump norm in (B2) gives\n$$\n \\|\\nabla G\\|_g^2\\le C_A\\frac{\\lambda_*^2}{u}\n             (a+P^{-1}z^{-1/3})\\langle H_+\\rangle_g\n            =o(1)\\langle H_+\\rangle_g\n$$\nsince $z\\ge K\\sqrt{\\rho/A}$. Single-jump increments are uniformly bounded by $C\\lambda_*(1/a+\\sum_r1/r)$, as needed in (3). Also\n$$\n 2\\tau\\lambda\\,\\mathbb E_g F\\le\n C_A\\lambda_*(\\rho a^3+1/P)\\langle H_+\\rangle_g .\n$$\nThe logarithmic normalizer in (3) is nonnegative. Absorb both costs using the fixed positive fraction of $H_+$ reserved in the local lower bound as in (D5). Thus $\\langle H_+\\rangle_g\\le C_A w\\rho |B|$, whence $\\mathbb E_g F\\le C_A(\\rho a^3+1/P)\\rho|B|$. Taking $P$ large and then $\\rho$ small, integrating the logarithmic moment derivative and using exponential Markov proves (B1).\n\nConsequently the score argument of dilute §4 applies with (B1) in place of (D5). Its integrated weight is $O(P(u+w s^2))=O_A(P(1+K^2))$. Choose the fixed score threshold $H$ large enough also to dominate twice the possible $C_R A$ change from the local replacements in [proof §5](proof.md#5-selection-on-every-replacement). Dummy endpoints must be isolated from the entire outer tuple, which costs probability at most $C\\rho a^3=o(1)$ per independent uniform site. The bound on their mean score is unchanged.\n\n## 3. Short time restraints\n\nAdd to eligibility and to every proposal and replacement cut the requirement of staying within $a/4$ of the respective lifted endpoint on the first and last time intervals of length $a$. We have $a=o(s)$ and $a=o(\\delta)$. For otherwise short paths failing this extra test and ending in any specified union of $b$ cells, the log moment of their count at parameter one is at most\n$$\n                         C_D e^{-c a} mb .\n$$\nIndeed on either interval the excursion martingale bounds the failure probability by $C e^{-ca}$. The complementary walk time gives a kernel bound $Cs^{-3}$, using reversibility at the terminal end. Both endpoints are within $Ds$ of the terminal cell. Use just one extra bin per cell in the proof of (7), with box radius $(D+3)s$, plateau to $Ds$, multiplier weight $e^{-\\kappa a}$ and gap $\\kappa a/\\delta$ for small fixed $\\kappa$. The refresh lower bound dominates the failure kernel for large $a$. The loss sum is $O_D(e^{-\\kappa a})$, half the gap pays the insertion and marked loss, and the Neumann trace is $O_D(1)$ as in §1. This proves the claimed log moment. Use this extra failure category along with (B1), the long-path estimate and the score and count bounds to obtain (8) with $q_{\\rm cl}\\to0$ as $\\rho\\downarrow0$. Six failure types within the ordinary count range still allow the common threshold $\\varepsilon b_-m/20$.\n\nBy the free half-bridge domination in [paths §4](paths.md#4-restoration-of-bridges), the new cut probability is at least $p_D-C_D e^{-ca}\\ge p_D/2$. Against the untouched background the same score bound and Jensen still pay a fixed factor for a whole row. Against any one further cut row with respective endpoint distances greater than $a$ there is zero contact on the two short intervals. The remaining mean action under the free conditioned bridge is at most\n$$\n                C_D u\\int_a^\\infty(1+t)^{-3/2}\\,dt\n                  \\le C_D A a^{-1/2}.\n$$\nHence the bounded-density comparison of paths §4 charges $1-O_{A,D,H}(a^{-1/2})$ as the lower factor per restored pair, even with one row frozen.\n\nAll required separations hold. The multiset of starts stays fixed and the two witnesses certify isolation there for every selected start. Each ordinary end used is isolated in the outer tuple by one of the selections. Special inner ends satisfy the dummy test. For the reverse defect transfer, changing one end can toggle only boundedly many other isolation flags, since sites isolated before a loss are pairwise separated by more than $a$ in one ball of radius $a$ about the new site. Use the same packing in reverse for gains. The extra short-time test of an unchanged trajectory is unchanged, and the score locality and far-choice comparisons therefore hold. In the summation replace the $O(u)$ pair loss by $O_{A,D,H}(a^{-1/2})=o(1)$. Equation (15) retains exactly the density normalization of dilute §5. This proves the assertion, including zero temperature by the same finite-volume limit.`)",
+      "returned_utc": "2026-12-23T17:59:49.329Z",
+      "output": "[no text returned]"
+    },
+    {
+      "time_utc": "2026-12-23T17:59:52.079Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1085",
+      "input": "await eval(load('c77'))(\"cat bounded.md; shasum -a 256 bounded.md\")",
+      "returned_utc": "2026-12-23T17:59:52.183Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T18:00:09.667Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1087",
+      "input": "await eval(load('o77'))(\"sed -n '336,468p' goel-v5.tex\",2300)",
+      "returned_utc": "2026-12-23T18:00:09.710Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T18:00:12.191Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1088",
+      "input": "await eval(load('o77'))(\"sed -n '468,494p' goel-v5.tex\")",
+      "returned_utc": "2026-12-23T18:00:12.230Z",
+      "output": "[long or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T18:00:25.160Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2435",
+      "input": "await eval(load('put'))('problems/PC-90677/repulsion.md',String.raw`# Arbitrary repulsion at low filling\n\nThis note gives a second extension. It uses [Dave Goel, v5, §§4–6](https://github.com/david44hello/paper_bose-hubbard-condensation/blob/v5/paper/bose_hubbard_condensation_v5.tex), denoted by G, including the contact avoidance and second moment estimates there. We take those parts of the preprint as inputs. We modify the proof of G's Theorem A at the two places where a logarithmic temperature loss occurs and check the remaining uses of small temperature. This extension has a separate dependency on G's dilute estimates. The [unit-filling proof](proof.md) does not require these estimates.\n\nUse hopping units as in [the main proof](proof.md), in particular $u=U/t$ and $\\tau=T/t$. Let the exact filling be $\\rho=N/V$, $V=L^3$, with periodic boundary conditions.\n\n**Proposition.** Given any $a>0$, there are $\\rho_a,c_a,b_a>0$ such that\n$$\n \\frac{\\langle b_0^\\dagger b_0\\rangle}{N}\\ge b_a\n \\quad (0<\\rho\\le\\rho_a,\\quad a\\le u\\le\\infty,\\quad 0\\le\\tau\\le c_a\\rho)\n$$\nfor all sufficiently large $L$ depending on $\\rho,a$. Here $u=\\infty$ means the restriction of the kinetic Hamiltonian to configurations with all positions distinct, and the observable is compressed to this subspace as well.\n\nTogether with [the weak-coupling argument](dilute.md) this gives absolute constants $\\rho_0,c,b>0$ for the same conclusion at $0<\\rho\\le\\rho_0$, **all** $0<u\\le\\infty$ and $0\\le\\tau\\le c\\min(1,u)\\rho$, allowing the size threshold to depend on $u,\\rho$. Indeed use the weak-coupling threshold at upper density one, decreased to at most one, as the fixed $a$ here and take minima of the constants. Neither argument reaches the ideal-gas temperature scale of order $\\rho^{2/3}$.\n\n## 1. Inserting a particle on a vacant site\n\nFirst take finite $u\\ge a$ and $0<\\tau\\le\\rho$. We need G's canonical increment estimate only with potential $-W$, $0\\le W\\le\\rho$, and prove\n$$\n F_j^W-F_{j-1}^W\\le C_a\\rho\\qquad (1\\le j\\le4\\rho V).             \\tag{R1}\n$$\nThis avoids a cost proportional to $\\tau\\log(1/\\rho)$ for distinguishing a new particle. The local creator below can be used directly on symmetric states.\n\nWrite $i=j-1$, $\\mathcal H=d\\Gamma(K_1)+u\\sum_x n_x(n_x-1)/2-n_W$, $K_1=-\\Delta$, $K_{\\rm tot}=d\\Gamma(K_1)$. Write $\\langle\\cdot\\rangle$ for the old $i$-particle Gibbs state. Put $Q=e^{-K_1/\\rho}$, $h=\\operatorname{Tr}Q\\asymp V\\rho^{3/2}$, as in [local §1](local.md#1-canonical-energy-estimates). Then\n$$\n \\langle K_{\\rm tot}\\rangle+u\\sum_x\\langle n_x(n_x-1)\\rangle\n       \\le C\\rho(i+h).                                            \\tag{R2}\n$$\nIndeed, a constant wave function on distinct tuples, extended by zero, has cost at most $6i(i-1)/(V-i+1)$, by the conditional chance that a neighbor site is occupied, or by counting outgoing forbidden edges. Use the entropy bound with half the kinetic energy as in local §1. The factor of two on the interaction is absorbed in $C$. All constants below may depend on $a$.\n\nTwo consequences of (R2) are\n$$\n \\sum_{x,z:\\ z\\sim x}\\langle n_x n_z\\rangle\n +\\sum_{x,y}Q_{xy}\\langle n_x n_y\\rangle\\le C_a\\rho(i+h).          \\tag{R3}\n$$\nFor the first sum use (D1) of [the dilute proof](dilute.md) with coupling $\\min(1,a)$ on translates of a cube of side two. Each kinetic edge or interaction is used a bounded number of times, and the factorial moment of each box counts all distinct-site pairs in it. For the second sum repeat (D4) at scale $s\\asymp\\rho^{-1/2}$, again using the smaller coupling in (D1). Explicitly the heat bound and the decay in grid-cell distance give a bound $C s^{-3}\\sum_B\\langle n_B^2\\rangle$. The factorial part is controlled by (D1) and (R2), and the rest by $s^{-3}i\\le C\\rho i$.\n\nFor the site projections $P_{r,x}=\\mathbf1_{n_x=r}$ put\n$$\n B_x^\\dagger=a_x^\\dagger P_{0,x},\\qquad B_x=P_{0,x}a_x .\n$$\nThus $B_x^\\dagger$ takes zero to one and vanishes on all other occupations. Let $B_k$ be the corresponding unitary Fourier combinations, $q_k=e^{-\\lambda_k/\\rho}$ with $\\lambda_k$ the one-body kinetic energies. Define\n$$\n D=\\sum_k q_k\\langle B_k B_k^\\dagger\\rangle,\\qquad\n A_1=\\sum_k q_k\\langle B_k[\\mathcal H,B_k^\\dagger]\\rangle .\n$$\nWe will show $D\\ge c_a(h+j)$ and $A_1\\le C_a\\rho(h+j)$.\n\nFor the first estimate,\n$$\n D=\\sum_k q_k\\langle B_k^\\dagger B_k\\rangle+\n (h/V)\\sum_x\\langle P_{0,x}-P_{1,x}\\rangle .\n$$\nThe second term is at least $h(1-2i/V)$. For $i\\ge h$ the corresponding ordinary annihilators have weighted squared norm $\\sum q_k\\langle a_k^\\dagger a_k\\rangle\\ge c i$ by Jensen and (R2). The weighted squared norm of their difference from $B_k$ is at most the unweighted one, equal to $\\sum_x\\langle n_x\\mathbf1_{n_x\\ge2}\\rangle\\le C_a\\rho(i+h)$. The triangle inequality and small $\\rho$ give the claimed bound in both regimes since $h\\ge1$.\n\nThe interaction commutes with $B_x^\\dagger$. The remaining commutator is exactly\n$$\n [\\mathcal H,B_x^\\dagger]=(6-W(x))B_x^\\dagger-\n \\sum_{z\\sim x}\\left[a_z^\\dagger(P_{0,x}-P_{1,x})\n                  +(a_x^\\dagger)^2 P_{0,x} a_z\\right].           \\tag{R4}\n$$\nIt follows by applying the on-site matrices. In the occupation basis every entry of the Gibbs density matrix is nonnegative, by the sign of the hopping and the exponential product formula. Also $Q_{xy}\\ge0$. Thus in the sum of (R4) paired on the left with $Q_{xy}B_y$ we can drop the negative terms involving $W$, $(a_x^\\dagger)^2P_{0,x}a_z$ and, after splitting off $-a_z^\\dagger$, the term $-(a_z^\\dagger-B_z^\\dagger)$. These three discarded operators have nonpositive entries including their signs. This leaves the kinetic sum with $B$ and a correction:\n$$\n A_1\\le\\sum_k\\lambda_k q_k\\langle B_k B_k^\\dagger\\rangle+\n \\sum_{x,z\\sim x,y} Q_{xy}\\langle B_y a_z^\\dagger R_x\\rangle ,\n \\qquad R_x=1-P_{0,x}+P_{1,x}.\n$$\nHere the sum ranges over $x$, its six neighbors $z$ and all $y$. The kinetic part is $O(\\rho(h+i))$ since $\\lambda_k q_k\\le C\\rho e^{-\\lambda_k/(2\\rho)}$, the commutator contribution is bounded by the doubled-scale trace and $\\sum B_x^\\dagger B_x\\le i$ in the old sector.\n\nFor $y$ distinct from $x,z$ commute $a_z^\\dagger$ to the left. The expectation is at most\n$$\n \\tfrac12\\langle R_x(n_z+B_y^\\dagger B_y)\\rangle\n \\le\\langle n_x n_z+n_x n_y\\rangle\n$$\nby $0\\le R_x\\le2n_x$. This is summable as required by (R3) and stochasticity of $Q$. For $y=z$ use $B_z a_z^\\dagger=P_{0,z}$, giving a bound $2\\langle n_x\\rangle$. For $y=x$ use $B_xR_x=2B_x$, giving at most $\\langle n_z+n_x\\rangle$. Both exceptions cost at most $C(h/V)i$ in total, since $Q_{xy}\\le h/V$. This proves the estimate for $A_1$.\n\nApply the spectral Jensen argument of local §1 with these creators. On the new sector\n$\\sum_k q_k B_k^\\dagger B_k\\le\\sum_x P_{1,x}\\le j$.\nHence\n$$\n e^{-A_1/(\\tau D)}\\le \\frac{jZ_j^W}{D Z_i^W}.\n$$\nSince $D/j$ is bounded below and $\\tau\\le\\rho$, this gives (R1), uniformly in the strength of the repulsion.\n\n## 2. Temperature in the local estimates of G\n\nHere we give the changes to G, using the exact density as its reference density. In §4.1 retain the energy lower bound in the canonical free energies lemma, using the fixed lower coupling $a$ for the two-label box estimate. The entropy cost there is at most $C\\tau N+C\\tau V(V^{-1}+\\tau^{3/2})$ by (D2). At $\\tau\\le c_a\\rho$ the first term can be made smaller than any prescribed fraction of the positive energy bound of order $\\rho N$. The rest is $o(\\rho N)$ for small density and large volume. Free-energy monotonicity is unchanged. For the upper increment use (R1). In §4.2 all uses have $W\\le\\rho$, and this also holds for the interpolation in §4.3.\n\nIn the first-color localization of §4.2 the number and sector-entropy costs of order $\\tau i$ are bounded by $C\\rho i$, absorbed in the choice of the large density multiplier. The other costs are bounded by $C\\tau+C\\tau^{5/2}(h'+4)^3|B|$ for mask radius $h's$, as there. Both are negligible against $\\rho^2(h'+4)^3|B|$ since $|B|\\ge c s^3$ and $s\\asymp K/\\sqrt\\rho$. In the lower-tail proof keep the distinct-position insertion of G. The term $C\\tau i$ is charged to the negative local number term, and the same two negligible costs are absorbed into the insertion gain. The differential inequality for $-\\log M_g$ uses only that $\\tau/\\rho$ is bounded. The spatial isolation test keeps the same constants after decreasing $c_a$ if necessary.\n\n## 3. Temperature in the marked trace of G\n\nIn §4.3 of G keep the three markings, cutoffs, multipliers and gaps. Change **every** marked operator on its torus box $\\Omega_{Q,h}$ to\n$$\n K_{\\Omega_{Q,h}}+\\delta^{-1}(1-\\Pi_{Q,h})+g_h\n$$\nwith $K_\\Omega$ the Neumann lattice Laplacian. This is the change used in [dilute §3](dilute.md#3-position-and-path-tests). The semigroup still dominates the same uniform refresh kernel because the Laplacian preserves constants and its heat kernel is nonnegative. The extra kinetic jumps contribute at most $C\\Sigma/\\delta$ in the tilted comparison by the original edge increment bound. Thus the loss on marks is at most $C\\Sigma/\\delta$ with an enlarged constant, and $W\\le\\rho$ is obtained by the same bin choices.\n\nTake $c_a$ small enough after fixing $K$ so $\\beta/\\delta\\ge4$. Each mark still pays the number change and tilt loss from half its gap. The logarithm of its unrestricted bosonic partition function for the remaining energy is at most\n$$\n 2e^{-\\beta g_h/2}\\operatorname{Tr}e^{-\\beta K_{\\Omega_{Q,h}}}\n \\le C (B_0+h+4)^3 e^{-\\kappa B_h},\n$$\nwhere $g_h=\\kappa B_h/\\delta$ and $B_0,h,B_h$ are G's neighborhood and bin parameters. Indeed $e^{-\\beta g_h/2}\\le1/2$ at the chosen gap, so use the geometric sums over the modes. The heat trace is bounded by the product of $C(1+\\ell/\\sqrt\\beta)$ for side lengths $\\ell\\le C(B_0+h+4)s$, by the cosine or periodic spectrum. Summing and taking the trace power gives at most $Cb\\Sigma$ in the logarithm for $b$ tested cells. This suffices for G's $Cmb\\Sigma$ since $m=\\rho s^3$ is large. The original-color contribution still has that latter bound by (R1) and the local mean estimate. This proves the required closed-slab visitor bounds throughout the enlarged temperature range.\n\n## 4. Completion and scope\n\nWith these estimates the hypotheses used in G §§4.4–4.7 and 5 are unchanged. In detail the isolation, occupation and visitor probabilities are the same bounds, and the remainder of the local test and survival estimates concern a slab of fixed duration $\\delta$ at each density. G's transfer to an open slab requires $\\beta\\ge2\\delta$. Its comparisons of bridge integrals, selection probabilities and summation over paths then use only those bounds and the geometric input. Use the order of choices in G §6, step (5) with the heat trace just proved in place of its use of $\\log(1/\\rho)$. Thus the accepted mass stays bounded below and the second moment stays bounded above uniformly for $u\\ge a$. Cauchy–Schwarz gives the proposition at positive temperature and finite $u$.\n\nAt fixed finite volume the hard-core limit first projects out repeated occupations by the positive gap of the interaction on their span. For instance the eigenvalues on the penalized subspace diverge by the min–max principle, and the bounded-energy eigenvectors have vanishing component there, with the limiting operator equal to the compressed kinetic matrix. This yields the hard-core Gibbs state at each positive temperature. At finite $u$ and at hard core the hopping on allowed unlabeled configurations is connected at these fillings. Perron–Frobenius and the limit $\\tau\\downarrow0$ give the asserted ground-state bound.\n\nThe new step for strong repulsion is the uniform canonical increment at temperature proportional to filling, together with the marked heat trace. The proof does not independently establish G's estimates on avoidance by conditioned bridges. A change to those inputs would require their use here to be revisited.`)",
+      "returned_utc": "2026-12-23T18:00:25.209Z",
+      "output": "[no text returned]"
+    },
+    {
+      "time_utc": "2026-12-23T18:00:36.885Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1089",
+      "input": "await eval(load('c77'))(String.raw`python3 - <<'PY'\nfrom pathlib import Path\nsrc=Path('bounded.md').read_text()\ns=src[:src.index('## 2.')] + r'''## 2. A single isolation scale also controls the scores\n\nUse the endpoint isolation test of [Goel v5, §4, Occupations and isolation](https://github.com/david44hello/paper_bose-hubbard-condensation/blob/v5/paper/bose_hubbard_condensation_v5.tex), with $a=\\lceil\\zeta\\rho^{-1/3}\\rceil$ and a small fixed $\\zeta>0$. Here and below $a$ denotes that radius, independently of the cell notation of the opening proof. Require each selected label to have no other label within sup distance $a$ at either respective endpoint, replacing both multiplicity tests. For any union $B$ of grid cells let $I_B$ count nonisolated labels in $B$, including neighbors outside $B$ in this test. Then for $\\lambda_*=a\\sqrt w$,\n$$\n \\log\\mathbb E e^{\\lambda_* I_B}\\le C_A\\lambda_*\\zeta^3\\rho |B|,\n \\qquad \\lambda_* m\\ge K^3\\zeta/(u\\rho^{1/3}).                   \\tag{B1}\n$$\n\nIndeed partition into boxes of sides between $a$ and $2a$. For each box meeting $B$ take a cutoff $\\phi_Q$ equal to one to distance $a$ from $Q$, tapering linearly to zero at $2a$. Put $F=\\sum_Q(n_{\\phi_Q}-1)_+$. Then $I_B\\le2F$ because any box containing a nonisolated label has at least two labels in its enlarged plateau. Enlarge $B$ by a fixed number of cells to $B^+$ covering all boxes expanded by $3a$, so $|B^+|\\le C|B|$ since $a=o(s)$. These expanded boxes have bounded overlap. Thus $F\\le Cn_{B^+}$, and the sum of squared jump differences of $F$ is at most $Ca^{-2}n_{B^+}$ since each jump changes only boundedly many terms by at most $1/a$ each.\n\nApply [local (3)](local.md#3-tilt-and-upper-tails) with $G=\\lambda F$, $0\\le\\lambda\\le\\lambda_*=o(1)$. Both the gradient and entropy costs are at most $Cw\\mathbb E_g n_{B^+}$. Absorb them using the number term of the local lower bound for $B^+$, reserving a fixed fraction of its restricted Neumann energy $H_+$ as in the proof of (D5). This gives $\\langle H_+\\rangle_g\\le C_A w\\rho|B|$. Each summand is bounded by $n(n-1)$ for the count $n$ on its expanded box. Apply (D1) on those boxes and sum by bounded overlap of sites and internal edges. Thus\n$$\n \\mathbb E_g F\\le C_A a^3\\langle H_+\\rangle_g/u\n    \\le C_A\\zeta^3\\rho|B|\n$$\nfor sufficiently small $\\rho$, with $C_A$ independent of $\\zeta$. Integrating the logarithmic moment derivative proves (B1). Choose $\\zeta$ small so exponential Markov controls isolation failures of short labels at both anchors as in [paths §3](paths.md#3-scores-and-selection), using the enlarged grid covers of volume at most $C_D s^3 b$. The same choice makes the rejection probability for requiring each independent uniform dummy end to be isolated from the entire outer tuple at most $C\\rho a^3\\le C'\\zeta^3$.\n\nThere is no need to test multiple scales in (D5) for this regime. Indeed, for any set of isolated anchors and $0\\le t\\le\\delta/2$, the heat and excursion bounds give\n$$\n \\sum_{x\\ {\\rm anchored}} k_t(y-x)\n   \\le C\\big((1+t)^{-3/2}+a^{-3}\\big) .\n$$\nUse $k_t(y-x)\\le C r^{-3}e^{-c d(y,x)/r}$ with $r=\\sqrt{1+t}$ and sum in shells of width $r$, since a ball of radius $jr$ contains at most $C(1+jr/a)^3$ anchors. The time integral of this bound multiplied by $u$ is $O(A+K^2\\zeta^{-3})$. The weighted time average argument of dilute §4 now controls both scores for short isolated labels by taking a sufficiently large fixed $H$. Increase it also to dominate twice the possible $C_R A$ change from the local replacements in [proof §5](proof.md#5-selection-on-every-replacement). The bound on the mean dummy score is unchanged.\n\n''' + src[src.index('## 3.'):]\nPath('single.md').write_text(s)\nPY\ncat single.md; shasum -a 256 single.md`)",
+      "returned_utc": "2026-12-23T18:00:36.951Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T18:00:40.268Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1090",
+      "input": "await eval(load('p77'))(\"cat repulsion.md; shasum -a 256 repulsion.md\")",
+      "returned_utc": "2026-12-23T18:00:40.364Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T18:00:50.588Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1091",
+      "input": "await eval(load('o77'))(\"grep -nE '\\\\\\\\subsection\\\\{|log\\\\(1/\\\\\\\\rho\\\\)|\\\\\\\\beta|T=o\\\\(|T\\\\^|T\\\\\\\\|T[_<=>]|\\\\\\\\tau' goel-v5.tex | sed -n '16,102p'; sed -n '726,890p;965,1060p' goel-v5.tex\",5900)",
+      "returned_utc": "2026-12-23T18:00:50.634Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T18:01:11.030Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2441",
+      "input": "text(await tools.apply_patch(`*** Begin Patch\n*** Update File: problems/PC-90677/check.py\n@@\n-\"\"\"Finite checks for local (1), the opening proof and dilute Section 4.\"\"\"\n+\"\"\"Finite algebra checks for the main proof and its extensions.\"\"\"\n@@\n-def rotate(state, labels, step):\n+def check_vacant_creation():\n+    # Check R4 one directed neighbor pair at a time, and the commuting\n+    # interaction. Unnormalized monomials make all entries integral.\n+    def project(x, r):\n+        def operation(m):\n+            if m[x] == r:\n+                yield m, 1\n+        return operation\n+\n+    def difference(left, right):\n+        out = Counter(left)\n+        out.subtract(right)\n+        return {key: value for key, value in out.items() if value}\n+\n+    checked = 0\n+    for m in product(range(6), repeat=2):\n+        for x, z in ((0, 1), (1, 0)):\n+            p = {m: 1}\n+            cx, cz = create(x), create(z)\n+            ax, az = remove(x), remove(z)\n+            p0, p1 = project(x, 0), project(x, 1)\n+\n+            def insert(v):\n+                return chain(v, cx, p0)\n+\n+            def hop(v):\n+                # Positive hopping matrix, before the overall minus sign.\n+                return Counter(chain(v, cz, ax)) + Counter(chain(v, cx, az))\n+\n+            assert interaction(insert(p)) == insert(interaction(p))\n+            lhs = difference(hop(insert(p)), insert(hop(p)))\n+            positive = Counter(chain(p, cz, p0)) + Counter(chain(p, cx, cx, p0, az))\n+            assert lhs == difference(positive, chain(p, cz, p1))\n+            assert chain(p, p0, ax, cx) == chain(p, p0)\n+            assert chain(p, cx, p0, ax) == chain(p, p1)\n+            checked += 1\n+    print(\"Vacant-site creation and hopping commutators:\", checked)\n+\n+\n+def rotate(state, labels, step):\n@@\n     check_deletion()\n+    check_vacant_creation()\n*** End Patch`))\nawait eval(load(\"sh\"))(String.raw`cd problems/PC-90677\npython3 - <<'PY'\nfrom pathlib import Path\np=Path(\"repulsion.md\")\ns=p.read_text().replace(\"§§4.4–4.7\", \"§§4.4–4.6\").replace(r\"\\sum_{x,z\\sim x,y}\",r\"\\sum_{x,y}\\sum_{z\\sim x}\").replace(\"and use the\",\"and use the\")\np.write_text(s)\np=Path(\"dilute.md\")\np.write_text(p.read_text().replace(\"the minimum count constraints\", \"the count ceilings\"))\np=Path(\"README.md\")\ns=p.read_text().replace(\"## The issue at unit filling\", r\"\"\"A [second extension](repulsion.md) uses Goel's avoidance estimates and a creator acting only on vacant sites. At sufficiently low filling, combining the two arguments gives an absolute positive lower bound on the condensate fraction for\n$$\n          0<U\\le\\infty,\\qquad 0\\le T\\le c\\min(t,U)\\rho.\n$$\nThis includes hard-core bosons at low filling. Goel v5 treats $U/t$ bounded away from zero with $T/t\\le\\rho/\\log(1/\\rho)$. For fixed repulsion the new range removes that logarithmic loss. The extension relies on the unreviewed preprint's estimates for conditioned bridges and selection probabilities.\n\n## The issue at unit filling\"\"\").replace(\"Relevant background includes\", \"5. [Arbitrary repulsion at low filling](repulsion.md). A uniform free-energy increment, a heat-trace comparison and the application of Goel's dilute path estimates.\\n\\nRelevant background includes\").replace(\"anchor counts.\\n\\n5.\", \"anchor counts.\\n5.\").replace(\"all four proof files with the route lemmas\",\"the five proof files with the cited route and avoidance estimates\").replace(\"the interaction commutator in a polynomial representation of bosons, endpoint identities including coincident starts and the common-cell label sums and a small overlapping-box example of the deletion rule.\", \"the ordinary and vacant-site creation commutators, endpoint identities including coincident starts, the common-cell label sums and a small overlapping-box example of the deletion rule.\")\np.write_text(s)\nPY\npython3 -I -B check.py | tee results.txt; date`)",
+      "returned_utc": "2026-12-23T18:01:11.200Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T18:01:15.572Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2442",
+      "input": "text(await tools.apply_patch(`*** Begin Patch\n*** Update File: problems/PC-90677/check.py\n@@\n-            assert interaction(insert(p)) == insert(interaction(p))\n+            assert not difference(interaction(insert(p)), insert(interaction(p)))\n*** End Patch`));await eval(load(\"sh\"))(\"cd problems/PC-90677; set -eo pipefail; python3 -I -B check.py > results.txt; cat results.txt; \"+load(\"np\")+\" -I -B check.py | diff -u results.txt -; grep '^#' repulsion.md; date\")",
+      "returned_utc": "2026-12-23T18:01:15.771Z",
+      "output": "{}\nCreation commutator on occupation vectors: 315\nEndpoint assignments and shared-label cases: 676\nCellwise sums with fixed last label: 25\nSingle moves for simultaneous occupancy constraints: 4950\nVacant-site creation and hopping commutators: 72\n# Arbitrary repulsion at low filling\n## 1. Inserting a particle on a vacant site\n## 2. Temperature in the local estimates of G\n## 3. Temperature in the marked trace of G\n## 4. Completion and scope\nWed Dec 23 19:01:15 CET 2026"
+    },
+    {
+      "time_utc": "2026-12-23T18:01:20.266Z",
+      "speaker": "main",
+      "event": "commentary",
+      "ref": "main.2443",
+      "text": "Bei der ersten Rechenprobe hat das Prüfprogramm zwei mathematisch gleiche Polynome unterschiedlich behandelt. Eines enthielt noch einen Eintrag mit Koeffizient null. Der Vergleich ist korrigiert, und alle 72 neuen Fälle stimmen unter zwei Python-Versionen überein. Ich wiederhole jetzt das vollständige Audit einschließlich der Voraussetzungen aus der Vorarbeit."
+    },
+    {
+      "time_utc": "2026-12-23T18:01:21.367Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2444",
+      "input": "eval(load(\"gl\"))([470,493],[758,786],[891,930],[982,1012],[1129,1165])",
+      "returned_utc": "2026-12-23T18:01:21.414Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T18:01:36.780Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1092",
+      "input": "text(load(\"p77\"));text(load(\"o77\"))",
+      "returned_utc": "2026-12-23T18:01:36.819Z",
+      "output": "[long or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T18:01:38.795Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1093",
+      "input": "await eval(load('o77'))(\"grep -n '\\\\\\\\subsection{' goel-v5.tex\")\nawait eval(load('p77'))(\"cat repulsion.md\")",
+      "returned_utc": "2026-12-23T18:01:38.856Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T18:01:46.359Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1095",
+      "input": "await eval(load('o77'))(\"sed -n '726,1062p' goel-v5.tex\",9500)",
+      "returned_utc": "2026-12-23T18:01:46.396Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T18:01:48.550Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1096",
+      "input": "await eval(load('o77'))(\"sed -n '1063,1413p' goel-v5.tex\",9000)",
+      "returned_utc": "2026-12-23T18:01:48.573Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T18:01:58.098Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1097",
+      "input": "await eval(load('o77'))(\"sed -n '134,494p' goel-v5.tex\",8800)",
+      "returned_utc": "2026-12-23T18:01:58.131Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T18:02:00.267Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1098",
+      "input": "await eval(load('o77'))(\"sed -n '494,727p' goel-v5.tex\",6300)",
+      "returned_utc": "2026-12-23T18:02:00.307Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T18:02:05.920Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1099",
+      "input": "await eval(load('p77'))(\"head -165 dilute.md; head -125 local.md; shasum -a 256 repulsion.md\",5900)",
+      "returned_utc": "2026-12-23T18:02:05.962Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T18:02:08.492Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1100",
+      "input": "await eval(load('p77'))(\"cat repulsion.md; ls -l\")",
+      "returned_utc": "2026-12-23T18:02:08.533Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T18:02:19.435Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1102",
+      "input": "await eval(load('p77'))(\"cat check.py README.md results.txt; shasum -a 256 *.md *.py *.txt; python3 -I -B check.py | diff -u results.txt -\",6000)",
+      "returned_utc": "2026-12-23T18:02:19.570Z",
+      "output": "[recorded result excerpt]\nCreation commutator on occupation vectors: 315\nEndpoint assignments and shared-label cases: 676\nCellwise sums with fixed last label: 25\nSingle moves for simultaneous occupancy constraints: 4950\nVacant-site creation and hopping commutators: 72"
+    },
+    {
+      "time_utc": "2026-12-23T18:02:22.472Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1103",
+      "input": "await eval(load('p77'))(\"tail -58 dilute.md; cat paths.md\",6100)",
+      "returned_utc": "2026-12-23T18:02:22.510Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T18:02:25.883Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1104",
+      "input": "await eval(load('p77'))(\"cat proof.md\",6600)",
+      "returned_utc": "2026-12-23T18:02:25.906Z",
+      "output": "[output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T18:02:29.095Z",
+      "speaker": "main",
+      "event": "exec",
+      "ref": "main.2452",
+      "input": "await eval(load('sh'))(`cd problems/PC-90677 && shasum -a 256 *.md *.py *.txt; python3 -I -B check.py | diff -u results.txt -; ${load('np')} -I -B check.py | diff -u results.txt -; date`)\nawait eval(load(\"issuecounts\"))([90677])",
+      "returned_utc": "2026-12-23T18:02:30.026Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T18:02:33.510Z",
+      "speaker": "magnetic",
+      "event": "exec",
+      "ref": "magnetic.1106",
+      "input": "await eval(load('p77'))(\"shasum -a 256 *.md\")",
+      "returned_utc": "2026-12-23T18:02:33.562Z",
+      "output": "[source or mixed output omitted]"
+    },
+    {
+      "time_utc": "2026-12-23T18:02:37.971Z",
+      "speaker": "magnetic",
+      "event": "final_answer",
+      "ref": "magnetic.1107",
+      "text": "PC-90677 einschließlich `repulsion.md` und Goel v5 §§4–6 erneut geprüft. Kein mathematischer Befund. Alle Prüfergebnisse stimmen exakt mit `results.txt` überein. Das Resultat für beliebige Abstoßung bleibt von Goels Abschätzungen für konditionierte Pfade abhängig. Keine Projektänderungen oder Veröffentlichung vorgenommen."
+    }
+  ]
+}
